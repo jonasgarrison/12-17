@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D2 PvE Build Architect</title>
+  <style>
+    :root {
+      --bg: #0b0f17;
+      --surface: #141a26;
+      --surface-alt: #1c2435;
+      --border: #2a354d;
+      --text: #eef2f7;
+      --muted: #94a3b8;
+      --accent: #38d39f;
+      --exotic: #ceae33;
+      --artifact: #60a5fa;
+    }
+    * { box-sizing: border-box; font-family: system-ui, -apple-system, sans-serif; }
+    body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.5; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 1.25rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+    header h1 { margin: 0; font-size: 1.35rem; letter-spacing: 0.04em; text-transform: uppercase; }
+    header h1 span { color: var(--exotic); }
+    .tag {
+      font-size: 0.72rem;
+      padding: 0.22rem 0.6rem;
+      border-radius: 999px;
+      background: rgba(56, 211, 159, 0.14);
+      color: var(--accent);
+      border: 1px solid rgba(56, 211, 159, 0.35);
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+    .tag.blue {
+      background: rgba(96, 165, 250, 0.14);
+      color: var(--artifact);
+      border-color: rgba(96, 165, 250, 0.35);
+    }
+    .container { max-width: 1200px; margin: 1.5rem auto; padding: 0 1rem; }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    .step-title {
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--muted);
+      margin: 0 0 0.6rem;
+    }
+    .btn-group { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1rem; }
+    button {
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.55rem 0.95rem;
+      font-size: 0.9rem;
+      cursor: pointer;
+      transition: 0.15s;
+    }
+    button:hover { border-color: var(--exotic); }
+    button.active {
+      background: var(--exotic);
+      color: #111;
+      border-color: var(--exotic);
+      font-weight: 700;
+    }
+    button.goal.active {
+      background: var(--accent);
+      color: #0b1110;
+      border-color: var(--accent);
+      font-weight: 700;
+    }
+    textarea {
+      width: 100%;
+      background: var(--surface-alt);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 0.7rem 0.85rem;
+      font-size: 0.92rem;
+      resize: vertical;
+      min-height: 58px;
+      margin-bottom: 0.9rem;
+    }
+    .generate-btn {
+      width: 100%;
+      background: linear-gradient(90deg, #ceae33, #f0c94d);
+      color: #111;
+      font-weight: 700;
+      font-size: 1rem;
+      padding: 0.75rem;
+      border: none;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      background: var(--surface-alt);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 1rem;
+    }
+    .card h3 {
+      margin: 0 0 0.55rem;
+      font-size: 0.84rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--exotic);
+    }
+    .card.artifact h3 { color: var(--artifact); }
+    .card ul { margin: 0; padding-left: 1.15rem; font-size: 0.89rem; }
+    .card li { margin-bottom: 0.38rem; }
+    .card p { margin: 0.25rem 0; font-size: 0.89rem; }
+    .muted { color: var(--muted); font-size: 0.83rem; }
+    .loop-box {
+      border-left: 3px solid var(--accent);
+      background: rgba(56, 211, 159, 0.08);
+      padding: 0.9rem 1rem;
+      border-radius: 6px;
+      margin-top: 1rem;
+      font-size: 0.92rem;
+    }
+    .pill {
+      display: inline-block;
+      background: #273248;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.22rem 0.58rem;
+      font-size: 0.82rem;
+      margin: 0.22rem 0.28rem 0 0;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div>
+    <h1>Destiny 2 <span>PvE Build Architect</span></h1>
+    <div class="muted">Live loadout optimizer covering all 3 classes, 6 subclasses &amp; 5 playstyle archetypes (90 combinations)</div>
+  </div>
+  <span class="tag">PvE Focused • Auto-Updating</span>
+</header>
+
+<div class="container">
+  <section class="panel">
+    <p class="step-title">1. Choose Your Class</p>
+    <div class="btn-group" id="classBtns">
+      <button type="button" class="active" data-value="Warlock">Warlock</button>
+      <button type="button" data-value="Titan">Titan</button>
+      <button type="button" data-value="Hunter">Hunter</button>
+    </div>
+
+    <p class="step-title">2. Choose Your Subclass</p>
+    <div class="btn-group" id="subclassBtns">
+      <button type="button" class="active" data-value="Strand">Strand</button>
+      <button type="button" data-value="Solar">Solar</button>
+      <button type="button" data-value="Void">Void</button>
+      <button type="button" data-value="Arc">Arc</button>
+      <button type="button" data-value="Stasis">Stasis</button>
+      <button type="button" data-value="Prismatic">Prismatic</button>
+    </div>
+
+    <p class="step-title">3. What Do You Want Out of This Build? (Click to toggle — updates live)</p>
+    <div class="btn-group" id="goalBtns">
+      <button type="button" class="goal active" data-value="survivability">Survivability</button>
+      <button type="button" class="goal active" data-value="ability spam">Ability Spam</button>
+      <button type="button" class="goal" data-value="crowd control">Crowd Control</button>
+      <button type="button" class="goal" data-value="ad clear">Ad Clear</button>
+      <button type="button" class="goal" data-value="boss dps">Boss DPS</button>
+    </div>
+
+    <textarea id="customPrompt" placeholder="Optional: Describe what you want (e.g., 'I want boss dps with rockets and survivability for raids...')">I want to be good for survivability and ability spam</textarea>
+
+    <button type="button" class="generate-btn" id="generateBtn">Generate / Refresh PvE Build Recommendation</button>
+    <div id="statusMsg" class="muted" style="margin-top:0.5rem;"></div>
+  </section>
+
+  <section id="result" class="panel" style="display:none;">
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:0.5rem; margin-bottom:1rem;">
+      <div>
+        <h2 id="buildTitle" style="margin:0; font-size:1.3rem;"></h2>
+        <div id="buildSubtitle" class="muted"></div>
+      </div>
+      <div style="display:flex; gap:0.4rem; flex-wrap:wrap;">
+        <span class="tag" id="buildTags"></span>
+        <span class="tag blue" id="artifactBadge"></span>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h3>Exotic Armor</h3>
+        <p><strong id="exoticArmorName"></strong></p>
+        <p class="muted" id="exoticArmorDesc"></p>
+      </div>
+      <div class="card">
+        <h3>Exotic Weapon</h3>
+        <p><strong id="exoticWeaponName"></strong></p>
+        <p class="muted" id="exoticWeaponDesc"></p>
+      </div>
+      <div class="card">
+        <h3>Specific Armor Set &amp; Bonuses</h3>
+        <p><strong id="armorSetName"></strong></p>
+        <p class="muted" id="armorSetDesc"></p>
+      </div>
+      <div class="card">
+        <h3>Legendary Weapon Synergy</h3>
+        <ul id="legendaryList"></ul>
+      </div>
+      <div class="card">
+        <h3>Aspects &amp; Fragments</h3>
+        <p><strong>Aspects:</strong> <span id="aspectsText"></span></p>
+        <p style="margin-top:0.4rem;"><strong>Fragments:</strong></p>
+        <ul id="fragmentsList"></ul>
+      </div>
+      <div class="card">
+        <h3>Top 3 Stat Priorities</h3>
+        <div id="statsContainer"></div>
+        <p class="muted" style="margin-top:0.55rem;" id="statTip"></p>
+      </div>
+      <div class="card">
+        <h3>Synergized Armor Mods</h3>
+        <ul id="armorModsList"></ul>
+      </div>
+      <div class="card artifact">
+        <h3>Seasonal Artifact &amp; Explicit Perks</h3>
+        <p><strong id="artifactName"></strong></p>
+        <ul id="artifactModsList"></ul>
+      </div>
+    </div>
+
+    <div class="loop-box">
+      <strong>Gameplay Loop:</strong> <span id="loopText"></span>
+    </div>
+  </section>
+</div>
+
+<script>
+  let selectedClass = "Warlock";
+  let selectedSubclass = "Strand";
+  let selectedGoals = new Set(["survivability", "ability spam"]);
+  let BUILD_DB = [];
+
+  // Playstyle-specific mod & stat overlays so all 90 Class x Subclass x Goal combinations produce tailored loadouts
+  const GOAL_OVERLAYS = {
+    "survivability": {
+      label: "Survivability",
+      stats: ["Resilience / Health (100+ Priority)", "Recovery / Class", "Discipline / Grenade"],
+      mods: [
+        "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+        "Arms: Heavy Handed (Orbs on powered melee) + Firepower",
+        "Chest: Concussive Dampener + 2x matching Elemental Resistances",
+        "Legs: Recuperation (instant HP on Orb) + Better Already",
+        "Class Item: Reaper + Powerful Attraction + Healthy Finisher"
+      ],
+      tip: "Prioritize 100 Resilience / Health first, then use Artifice armor (+3 mods) to hit your Recovery/Class tier."
+    },
+    "ability spam": {
+      label: "Ability Spam",
+      stats: ["Discipline / Grenade (100+ Priority)", "Strength / Melee", "Resilience / Health"],
+      mods: [
+        "Helmet: Harmonic Siphon + Ashes to Assets (or Hands-On)",
+        "Arms: Impact Induction + Momentum Transfer + Grenade Kickstart",
+        "Chest: Concussive Dampener + Charged Up",
+        "Legs: Innervation (Grenade on Orb) + Invigoration (Melee on Orb) + Insulation",
+        "Class Item: Bomber + Outreach + Distribution"
+      ],
+      tip: "Pair Orb generation (Reaper + Siphon) with Kickstart and cooldown-on-pickup leg mods for nonstop ability uptime."
+    },
+    "crowd control": {
+      label: "Crowd Control",
+      stats: ["Discipline / Grenade (100+ Priority)", "Resilience / Health", "Strength / Melee"],
+      mods: [
+        "Helmet: Harmonic Siphon + Special Ammo Finder",
+        "Arms: Bolstering Detonation + Focusing Strike + Firepower",
+        "Chest: Concussive Dampener + Melee Damage Resistance",
+        "Legs: Innervation + Absolution + Elemental Weapon Surge",
+        "Class Item: Reaper + Distribution + Utility Kickstart"
+      ],
+      tip: "Keep your grenade and class ability cycling constantly to chain Suspend, Freeze, Blind, or Suppress."
+    },
+    "ad clear": {
+      label: "Ad Clear",
+      stats: ["Discipline / Grenade", "Resilience / Health", "Strength / Melee"],
+      mods: [
+        "Helmet: Harmonic Siphon + Kinetic/Special Siphon + Heavy Ammo Finder",
+        "Arms: Heavy Handed + Firepower + Fastball",
+        "Chest: Concussive Dampener + Elemental Resistances",
+        "Legs: Weapon Surge (x2 matching Primary/Special) + Recuperation",
+        "Class Item: Reaper + Time Dilation + Bomber"
+      ],
+      tip: "Time Dilation extends your Weapon Surge damage bonus while Siphon mods keep Armor Charge maxed across waves."
+    },
+    "boss dps": {
+      label: "Boss DPS",
+      stats: ["Resilience / Health", "Discipline / Grenade", "Intellect / Super"],
+      mods: [
+        "Helmet: Harmonic Siphon + Heavy Ammo Finder + Heavy Ammo Scout",
+        "Arms: Elemental Loader (matching Heavy) + Dexterity (Energy/Heavy swap)",
+        "Chest: Reserve Mod (x2 matching Heavy weapon) + Concussive Dampener",
+        "Legs: 3x Elemental Weapon Surge (matching your Heavy DPS weapon)",
+        "Class Item: Time Dilation + Reaper + Distribution"
+      ],
+      tip: "Swap to matching Weapon Surges + Reserve mods before rallying the banner to maximize burst and total DPS."
+    }
+  };
+
+  // Explicit Seasonal Artifacts & Perks mapped by Subclass
+  const ARTIFACT_MAP = {
+    "Strand": {
+      name: "Episode: Heresy Artifact",
+      perks: [
+        "Col 2 — Unraveling Orbs: Picking up an Orb of Power or Tangle grants Strand weapons Unraveling Rounds.",
+        "Col 4 — Horde Shuttle: Damaging unraveled targets with a weapon spawns Threadlings.",
+        "Col 3 — Disruptor Spike: Improves Exhaust and Sever so targets deal even less outgoing damage.",
+        "Col 1 — Piercing Sidearms: Sidearms pierce shields and stun Barrier Champions."
+      ]
+    },
+    "Arc": {
+      name: "Episode: Heresy Artifact",
+      perks: [
+        "Col 2 — Overclock and Load: While Amplified or holding Bolt Charge, Arc weapons gain handling & reload speed.",
+        "Col 3 — Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: spawns Orbs + heals).",
+        "Col 4 — Flashover: Max Bolt Charge makes you Amplified and boosts lightning bolt damage.",
+        "Col 5 — Defibrillating Blast: Stunning a Champion grants max Bolt Charge and triggers a healing/jolting Arc bolt."
+      ]
+    },
+    "Void": {
+      name: "Episode: Heresy Artifact",
+      perks: [
+        "Col 2 — Volatile Marksman: Rapid Void precision hits/kills grant Volatile Rounds (Boost: class energy).",
+        "Col 4 — Maligned Harvest: Rapidly applying Volatile causes your next Void hit to trigger a weakening burst.",
+        "Col 5 — Void Flux: Defeating weakened targets with Void weapons spreads Volatile to nearby foes.",
+        "Col 1 — Overload Machine Gun: Machine Guns stun Overload Champions and are Overcharged."
+      ]
+    },
+    "Stasis": {
+      name: "Episode: Revenant Artifact (Slayer Baron Apothecary Satchel)",
+      perks: [
+        "Col 2 — One With Frost: While Frost Armor is active, Stasis weapons gain reload speed & stability.",
+        "Col 3 — Wind Chill: Rapid Stasis weapon precision hits grant Frost Armor stacks.",
+        "Col 4 — Hail the Storm: Shattering Stasis Crystals releases damaging/slowing ice shards.",
+        "Col 5 — Brain Freeze & Served Cold: Frozen enemies emit slowing fog; Stasis Shards grant class ability energy."
+      ]
+    },
+    "Solar": {
+      name: "Episode: Heresy Artifact",
+      perks: [
+        "Col 2 — Legend Incarnate: Weapons with Timelost Magazine gain bonus damage and are Overcharged.",
+        "Col 3 — Hold the Line: While surrounded, Machine Guns/Glaives reload faster and heal on final blows.",
+        "Col 4 — Debilitating Wave (Alt: Revenant Col 4): Finishers emit a Solar damaging wave.",
+        "Col 1 — Piercing Sidearms / Overload Machine Gun for anti-Champion coverage."
+      ]
+    },
+    "Prismatic": {
+      name: "Episode: Revenant Artifact (Slayer Baron Apothecary Satchel)",
+      perks: [
+        "Col 3 — Power From Pain: Multikills against Weakened targets grant Devour.",
+        "Col 4 — Concussive Reload: Grenade Launchers inflict 15% Weaken on bosses & Champions (Boost: auto-reloads stowed weapons).",
+        "Col 5 — Kinetic Impacts: Sustained Power GL hits trigger an Unstoppable-stunning shockwave.",
+        "Col 5 — Conductive Cosmic Crystal: Arc/Void abilities deal bonus damage to Stasis-debuffed targets."
+      ]
+    }
+  };
+
+  // Wire up Class, Subclass, and Goal buttons with live re-render
+  function bindButtons() {
+    document.querySelectorAll("#classBtns button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedClass = btn.dataset.value;
+        document.querySelectorAll("#classBtns button").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        generateBuild();
+      });
+    });
+
+    document.querySelectorAll("#subclassBtns button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        selectedSubclass = btn.dataset.value;
+        document.querySelectorAll("#subclassBtns button").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        generateBuild();
+      });
+    });
+
+    document.querySelectorAll("#goalBtns button").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const g = btn.dataset.value;
+        if (selectedGoals.has(g)) {
+          if (selectedGoals.size > 1) { // keep at least 1 active for clean output
+            selectedGoals.delete(g);
+            btn.classList.remove("active");
+          }
+        } else {
+          selectedGoals.add(g);
+          btn.classList.add("active");
+        }
+        generateBuild();
+      });
+    });
+
+    document.getElementById("generateBtn").addEventListener("click", generateBuild);
+    document.getElementById("customPrompt").addEventListener("input", () => {
+      if (BUILD_DB.length) generateBuild();
+    });
+  }
+
+  // Load builds.json
+  fetch("./builds.json")
+    .then(res => res.json())
+    .then(data => {
+      BUILD_DB = data;
+      document.getElementById("statusMsg").textContent = `Loaded ${BUILD_DB.length} core PvE templates (90 Class × Subclass × Goal combinations active).`;
+      generateBuild();
+    })
+    .catch(() => {
+      document.getElementById("statusMsg").textContent = "Note: Host on GitHub Pages or a local server so builds.json can load.";
+    });
+
+  function generateBuild() {
+    if (!BUILD_DB.length) return;
+
+    const promptText = document.getElementById("customPrompt").value.toLowerCase();
+    const candidates = BUILD_DB.filter(b => b.class === selectedClass && b.subclass === selectedSubclass);
+    const pool = candidates.length ? candidates : BUILD_DB;
+
+    // Combine button goals + free-text keyword detection
+    const activeGoalList = Array.from(selectedGoals);
+    Object.keys(GOAL_OVERLAYS).forEach(k => {
+      if (promptText.includes(k) && !activeGoalList.includes(k)) activeGoalList.push(k);
+    });
+    const primaryGoal = activeGoalList[0] || "survivability";
+
+    let best = pool[0];
+    let bestScore = -1;
+    for (const b of pool) {
+      let score = 0;
+      b.goals.forEach(g => {
+        if (selectedGoals.has(g)) score += 4;
+        if (promptText.includes(g)) score += 3;
+      });
+      if (score > bestScore) {
+        bestScore = score;
+        best = b;
+      }
+    }
+
+    const overlay = GOAL_OVERLAYS[primaryGoal] || GOAL_OVERLAYS["survivability"];
+    const artifact = best.artifact || ARTIFACT_MAP[selectedSubclass] || ARTIFACT_MAP["Strand"];
+
+    document.getElementById("result").style.display = "block";
+    document.getElementById("buildTitle").textContent = best.title;
+    document.getElementById("buildSubtitle").textContent = `Optimized for: ${activeGoalList.map(g => g.toUpperCase()).join(" + ")}`;
+    document.getElementById("buildTags").textContent = `${best.class} • ${best.subclass} • PvE`;
+    document.getElementById("artifactBadge").textContent = artifact.name;
+
+    document.getElementById("exoticArmorName").textContent = best.exoticArmor.name;
+    document.getElementById("exoticArmorDesc").textContent = best.exoticArmor.desc;
+    document.getElementById("exoticWeaponName").textContent = best.exoticWeapon.name;
+    document.getElementById("exoticWeaponDesc").textContent = best.exoticWeapon.desc;
+    document.getElementById("armorSetName").textContent = best.armorSet.name;
+    document.getElementById("armorSetDesc").textContent = best.armorSet.desc;
+
+    document.getElementById("legendaryList").innerHTML = best.legendaries.map(i => `<li>${i}</li>`).join("");
+    document.getElementById("aspectsText").textContent = best.aspects;
+    document.getElementById("fragmentsList").innerHTML = best.fragments.map(i => `<li>${i}</li>`).join("");
+
+    // Merge Goal-specific stats & mods so toggling buttons visibly updates the build
+    document.getElementById("statsContainer").innerHTML = overlay.stats.map(s => `<span class="pill">${s}</span>`).join("");
+    document.getElementById("statTip").textContent = overlay.tip;
+    document.getElementById("armorModsList").innerHTML = overlay.mods.map(m => `<li>${m}</li>`).join("");
+
+    document.getElementById("artifactName").textContent = artifact.name;
+    document.getElementById("artifactModsList").innerHTML = artifact.perks.map(p => `<li>${p}</li>`).join("");
+
+    document.getElementById("loopText").textContent = best.loop;
+  }
+
+  bindButtons();
+</script>
+</body>
+</html>
