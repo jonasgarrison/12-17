@@ -1,0 +1,2979 @@
+[
+  {
+    "class": "Warlock",
+    "subclass": "Strand",
+    "goals": [
+      "survivability",
+      "ability spam",
+      "crowd control"
+    ],
+    "title": "Mataiodox\u00eda Needle-Spam Suspend Warlock",
+    "exoticArmor": {
+      "name": "Mataiodox\u00eda (Chest)",
+      "desc": "Arcane Needle targets emit a suspending burst when defeated; defeating suspended targets refunds melee energy and grants intrinsic Anti-Barrier."
+    },
+    "exoticWeapon": {
+      "name": "Wish-Keeper (Kinetic Bow) or Final Warning (Kinetic Sidearm)",
+      "desc": "Wish-Keeper creates extra Suspend traps on kills; Final Warning shreds Unraveled targets at close-to-mid range."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Artifice Armor provides a free +3 stat slot on every piece to hit double/triple 100s in Resilience, Discipline, and Strength."
+    },
+    "legendaries": [
+      "Rufus's Fury (Auto Rifle) \u2014 Demolitionist + Hatchling",
+      "Scintillation (Linear Fusion Rifle) \u2014 Rewind Rounds + Bait and Switch",
+      "Indebted Kindness (Rocket Sidearm) \u2014 Lead from Gold + Voltshot"
+    ],
+    "aspects": "Weavewalk + The Wanderer (or Mindspun Invocation)",
+    "fragments": [
+      "Thread of Generation \u2014 Dealing damage generates grenade energy",
+      "Thread of Warding \u2014 Picking up an Orb of Power grants Woven Mail",
+      "Thread of Fury \u2014 Damaging targets with a Tangle grants melee energy",
+      "Thread of Mind \u2014 Defeating suspended targets grants class ability energy"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Recovery"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Insulation + Strand Weapon Surge",
+      "Class Item: Reaper + Distribution + Outreach"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Tag enemies with Arcane Needle to unravel and mark them \u2192 defeat a marked target to emit a suspending burst and refund melee energy \u2192 grab Orbs for Woven Mail and Recuperation healing \u2192 use Weavewalk to escape danger or throw Tangles to chain more Suspends."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Strand",
+    "goals": [
+      "ad clear",
+      "boss dps"
+    ],
+    "title": "Swarmers Threadling Army Broodweaver",
+    "exoticArmor": {
+      "name": "Swarmers (Legs)",
+      "desc": "Destroying a Tangle spawns two Threadlings, and all Threadlings Unravel targets they damage."
+    },
+    "exoticWeapon": {
+      "name": "Quicksilver Storm (Kinetic Auto) or Euphony (Special Linear Fusion)",
+      "desc": "Euphony ramps up huge boss DPS every time Threadlings deal damage; Quicksilver spawns nonstop Tangles."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Balances Resilience and Discipline while keeping full leg/chest mod flexibility for Threadling/Strand DPS."
+    },
+    "legendaries": [
+      "The Call (Rocket Sidearm) \u2014 Lead from Gold + Hatchling",
+      "Marcato-45 (Machine Gun) \u2014 Demolitionist + Hatchling",
+      "Scintillation (Linear Fusion) \u2014 Rewind Rounds + Bait and Switch"
+    ],
+    "aspects": "Weaver's Call (Rift spawns Threadlings) + Mindspun Invocation (Threadling Grenade)",
+    "fragments": [
+      "Thread of Evolution \u2014 Threadlings travel farther and deal +33% damage",
+      "Thread of Generation \u2014 Dealing damage generates grenade energy",
+      "Thread of Rebirth \u2014 Strand weapon final blows have a chance to spawn a Threadling",
+      "Thread of Warding \u2014 Orbs grant Woven Mail"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Firepower + Bolstering Detonation",
+      "Chest: Concussive Dampener + Reserve Mods",
+      "Legs: 2x Strand Weapon Surge + Recuperation",
+      "Class Item: Reaper + Bomber + Time Dilation"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Consume your Threadling Grenade to perch 5 Threadlings \u2192 cast Rift to launch up to 8 Threadlings at once \u2192 destroy the Tangle they create with Swarmers for two more Threadlings and Unravel chains \u2192 melt majors/bosses with Euphony."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Strand",
+    "goals": [
+      "crowd control",
+      "ad clear"
+    ],
+    "title": "Necrotic Grip Poison & Mass-Suspend Warlock",
+    "exoticArmor": {
+      "name": "Necrotic Grip (Gauntlets)",
+      "desc": "Damaging combatants with Arcane Needle spreads corrosive poison over time; pairs with Weapons of Sorrow for room-wide chain clears."
+    },
+    "exoticWeapon": {
+      "name": "Osteo Striga (Kinetic SMG) or Thorn (Kinetic Hand Cannon)",
+      "desc": "Poison bursts keep Necrotic Grip chains going on every kill while overflowing the magazine."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Keeps Resilience, Discipline, and Strength high so Shackle Grenade and Arcane Needle stay ready."
+    },
+    "legendaries": [
+      "The Call (Rocket Sidearm) \u2014 Demolitionist + One for All",
+      "Koraxis's Distress (Heavy GL) \u2014 Reconstruction + Hatchling",
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot"
+    ],
+    "aspects": "Mindspun Invocation (Weaver's Trance Shackle Grenade) + The Wanderer",
+    "fragments": [
+      "Thread of Generation \u2014 Continuous grenade energy from poison tick damage",
+      "Thread of Mind \u2014 Defeating suspended targets refunds class ability energy",
+      "Thread of Continuity \u2014 Suspend and Unravel last longer",
+      "Thread of Warding \u2014 Woven Mail on Orb pickup"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Kinetic Siphon + Special Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Innervation + Kinetic/Strand Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Consume your Shackle Grenade to activate Weaver's Trance \u2192 defeat one enemy with Osteo Striga or Arcane Needle to suspend the whole room \u2192 poison ticks trigger Thread of Generation for nonstop grenade uptime."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Solar",
+    "goals": [
+      "survivability",
+      "ability spam"
+    ],
+    "title": "Speaker's Sight Infinite Restoration Warlock",
+    "exoticArmor": {
+      "name": "Speaker's Sight (Helmet)",
+      "desc": "Turns Healing Grenade into a Restorative Turret that heals allies and spawns Orbs of Power."
+    },
+    "exoticWeapon": {
+      "name": "No Hesitation (Support Auto) or Dragon's Breath (Heavy Rocket)",
+      "desc": "Dragon's Breath applies passive Scorch and Ignitions; Sunshot is a great ad-clear alternative."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Stacks 100 Resilience, 100 Discipline, and high Recovery so Healing Turrets never leave the field."
+    },
+    "legendaries": [
+      "Zaouli's Bane (Hand Cannon) \u2014 Explosive Payload + Incandescent",
+      "Aberrant Action (Rocket Sidearm) \u2014 Heal Clip + Incandescent",
+      "Apex Predator (Rocket Launcher) \u2014 Reconstruction + Bait and Switch"
+    ],
+    "aspects": "Touch of Flame + Hellion (Solar Mortar Soul)",
+    "fragments": [
+      "Ember of Benevolence \u2014 Healing/buffing allies speeds up ability regen by 400%",
+      "Ember of Empyrean \u2014 Solar kills extend Restoration and Radiant",
+      "Ember of Solace \u2014 Radiant and Restoration last longer",
+      "Ember of Ashes \u2014 Apply more Scorch stacks to targets"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Special Ammo Finder",
+      "Arms: Firepower + Momentum Transfer",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Innervation + Solar Weapon Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Drop your Healing Turret near your team to trigger Ember of Benevolence \u2192 summon Hellion on class ability \u2192 chain Solar kills to keep Restoration and Radiant active permanently."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Solar",
+    "goals": [
+      "ad clear",
+      "ability spam"
+    ],
+    "title": "Sunbracers Endless Solar Grenade Warlock",
+    "exoticArmor": {
+      "name": "Sunbracers (Gauntlets)",
+      "desc": "Powered Solar melee kills let you throw up to 5 free, lava-spewing Solar Grenades in a row."
+    },
+    "exoticWeapon": {
+      "name": "Sunshot (Energy Hand Cannon) or Monte Carlo (Kinetic Auto)",
+      "desc": "Monte Carlo guarantees instant melee resets; Sunshot wipes any survivors with chaining Solar explosions."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Prioritizes Resilience, Strength, and Discipline for seamless melee-to-grenade loops."
+    },
+    "legendaries": [
+      "Zaouli's Bane \u2014 Explosive Payload + Incandescent",
+      "Riptide (Fusion Rifle) \u2014 Auto-Loading + Chill Clip",
+      "Apex Predator \u2014 Reconstruction + Bait and Switch"
+    ],
+    "aspects": "Touch of Flame + Heat Rises (airborne kills refund melee energy)",
+    "fragments": [
+      "Ember of Ashes \u2014 More Scorch stacks for faster Ignitions",
+      "Ember of Searing \u2014 Defeating scorched targets grants melee energy and a Firesprite",
+      "Ember of Empyrean \u2014 Solar kills extend Restoration",
+      "Ember of Singeing \u2014 Scorching targets recharges Phoenix Dive faster"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Ashes to Assets + Harmonic Siphon",
+      "Arms: Momentum Transfer + Heavy Handed",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Invigoration + Solar Weapon Surge",
+      "Class Item: Reaper + Distribution + Outreach"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Jump and get a Snap melee kill (use Phoenix Dive while Heat Rises is active for Restoration x2) \u2192 blanket the room in 5 Touch of Flame Solar Grenades \u2192 airborne/scorched kills refill your Snap instantly."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Solar",
+    "goals": [
+      "boss dps",
+      "crowd control"
+    ],
+    "title": "Starfire / Song of Flame Boss-Burn Warlock",
+    "exoticArmor": {
+      "name": "Starfire Protocol (Chest) or Rain of Fire (Legs)",
+      "desc": "Starfire grants two Fusion Grenades and refunds them on empowered damage; Rain of Fire reloads all weapons on Icarus Dash."
+    },
+    "exoticWeapon": {
+      "name": "Dragon's Breath (Heavy Rocket) or Still Hunt (Energy Sniper)",
+      "desc": "Dragon's Breath fires passive Scorch rockets while you spam Fusion Grenades and Special weapons."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Salvations Edge / Master Dungeon)",
+      "desc": "Maxes Resilience and Discipline with spare energy for 3x Solar Weapon Surges."
+    },
+    "legendaries": [
+      "Aberrant Action \u2014 Heal Clip + Incandescent",
+      "Supremacy (Sniper Rifle) \u2014 Rewind Rounds + Kinetic Tremors",
+      "Apex Predator \u2014 Reconstruction + Bait and Switch"
+    ],
+    "aspects": "Touch of Flame + Hellion",
+    "fragments": [
+      "Ember of Ashes \u2014 More Scorch stacks",
+      "Ember of Char \u2014 Ignitions spread Scorch",
+      "Ember of Torches \u2014 Powered melee grants Radiant",
+      "Ember of Singeing \u2014 Faster Rift/Dive recharge"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Intellect / Super"
+    ],
+    "armorMods": [
+      "Helmet: Heavy Ammo Finder + Heavy Ammo Scout",
+      "Arms: Solar Loader + Dexterity",
+      "Chest: 2x Solar Reserve Mods + Concussive Dampener",
+      "Legs: 3x Solar Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Distribution"
+    ],
+    "artifact": {
+      "name": "Queensfoil Censer",
+      "perks": [
+        "Col 2 \u2014 Kindling Trigger: While Radiant, Solar weapons apply Scorch to unscorched combatants.",
+        "Col 3 \u2014 Flint Striker: Rapid Solar precision hits or final blows grant Radiant.",
+        "Col 4 \u2014 Revitalizing Blast: Solar ability damage weakens Champions and bosses.",
+        "Col 5 \u2014 Rays of Precision / Argent Ordnance: Solar precision final blows while Radiant Ignite; Rockets consume Armor Charge for bonus damage & reload."
+      ]
+    },
+    "loop": "Drop Empowering Rift or cast Song of Flame \u2192 fire Dragon's Breath \u2192 alternate Fusion Grenades and Special weapon shots while Hellion and Ignitions chunk the boss."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Void",
+    "goals": [
+      "ability spam",
+      "ad clear"
+    ],
+    "title": "Contraverse Hold Vortex Grenade Voidwalker",
+    "exoticArmor": {
+      "name": "Contraverse Hold (Gauntlets)",
+      "desc": "Grants damage resistance while charging Void grenades and refunds large grenade energy on Vortex hits."
+    },
+    "exoticWeapon": {
+      "name": "Graviton Lance (Energy Pulse) or Buried Bloodline (Special Sidearm)",
+      "desc": "Graviton Lance clears entire rooms with Cosmology explosions; Buried Bloodline weakens targets on demand."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Locks in 100 Resilience and 100 Discipline for nonstop Vortex Grenade chains."
+    },
+    "legendaries": [
+      "Elsie's Rifle \u2014 Repulsor Brace + Destabilizing Rounds",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "The Call \u2014 Lead from Gold + One for All"
+    ],
+    "aspects": "Feed the Void (enhanced Devour) + Chaos Accelerant",
+    "fragments": [
+      "Echo of Undermining \u2014 Void grenades Weaken targets",
+      "Echo of Remnants \u2014 Lingering Vortex Grenades last longer",
+      "Echo of Instability \u2014 Grenade kills grant Volatile Rounds",
+      "Echo of Persistence \u2014 Longer Devour"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Ashes to Assets + Harmonic Siphon",
+      "Arms: Firepower + Bolstering Detonation",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Innervation + Recuperation + Void Weapon Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Charge and throw a Vortex Grenade into a pack to Weaken and trigger Devour \u2192 Contraverse refunds most of your grenade immediately \u2192 clean up with Graviton Lance."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Void",
+    "goals": [
+      "survivability",
+      "crowd control"
+    ],
+    "title": "Briarbinds Redeployable Void Soul Warlock",
+    "exoticArmor": {
+      "name": "Briarbinds (Gauntlets)",
+      "desc": "Lets you pick up and redeploy your Void Soul as many times as you want; it grows stronger with every kill."
+    },
+    "exoticWeapon": {
+      "name": "Collective Obligation (Energy Pulse) or Le Monarque (Energy Bow)",
+      "desc": "Le Monarque suppresses Overloads and spreads poison; Collective Obligation leeches Volatile and Weaken."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Balances Resilience, Recovery, and Discipline for rapid Void Soul uptime."
+    },
+    "legendaries": [
+      "Claws of the Wolf \u2014 Repulsor Brace + Destabilizing Rounds",
+      "Commemoration (Machine Gun) \u2014 Reconstruction + Killing Tally",
+      "Lost Signal \u2014 Auto-Loading + Demolitionist"
+    ],
+    "aspects": "Feed the Void + Child of the Old Gods",
+    "fragments": [
+      "Echo of Harvest \u2014 Defeating weakened targets creates an Orb and Void Breach",
+      "Echo of Expulsion \u2014 Void ability kills explode",
+      "Echo of Persistence \u2014 Longer Devour & Overshield",
+      "Echo of Undermining \u2014 Weakening grenades"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Recovery / Class",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Bolstering Detonation",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Orbs of Restoration + Void Weapon Surge",
+      "Class Item: Reaper + Utility Kickstart + Bomber"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Cast Rift and tag an enemy to deploy a Void Soul \u2192 it drains HP and weakens everything nearby while Devour keeps you full \u2192 pick up the soul and throw it onto the next group."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Void",
+    "goals": [
+      "boss dps",
+      "survivability"
+    ],
+    "title": "Nezarec's Sin Nova Bomb & GL DPS Warlock",
+    "exoticArmor": {
+      "name": "Nezarec's Sin (Helmet)",
+      "desc": "Any Void final blow significantly speeds up recharge rate for all abilities and Nova Bomb."
+    },
+    "exoticWeapon": {
+      "name": "Buried Bloodline (Special Sidearm) or Tractor Cannon (Heavy Shotgun)",
+      "desc": "Tractor Cannon provides a 30% boss debuff; Buried Bloodline handles majors and keeps Devour up."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Pushes Resilience, Discipline, and Intellect to optimize Nova Bomb swaps."
+    },
+    "legendaries": [
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "The Title \u2014 Repulsor Brace + Destabilizing Rounds",
+      "Supremacy \u2014 Rewind Rounds + Kinetic Tremors"
+    ],
+    "aspects": "Feed the Void + Child of the Old Gods",
+    "fragments": [
+      "Echo of Undermining \u2014 Void grenades Weaken bosses",
+      "Echo of Instability \u2014 Volatile Rounds on grenade kill",
+      "Echo of Persistence \u2014 Longer Devour",
+      "Echo of Provision \u2014 Grenade hits grant melee energy"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Intellect / Super"
+    ],
+    "armorMods": [
+      "Helmet: Heavy Ammo Finder + Harmonic Siphon",
+      "Arms: Void Loader + Dexterity",
+      "Chest: 2x Void Reserve Mods + Concussive Dampener",
+      "Legs: 3x Void Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Distribution"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Farm Void kills to charge Nova Bomb rapidly with Nezarec's Sin \u2192 toss a weakening grenade at the boss \u2192 drop Cataclysm Nova Bomb and unload Envious/Bait and Switch Edge Transit."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Arc",
+    "goals": [
+      "ability spam",
+      "ad clear"
+    ],
+    "title": "Fallen Sunstar Ionic Trace Stormcaller",
+    "exoticArmor": {
+      "name": "Fallen Sunstar (Helmet)",
+      "desc": "Supercharges every Ionic Trace to move faster and refund huge energy to you and nearby allies."
+    },
+    "exoticWeapon": {
+      "name": "Coldheart (Energy Trace Rifle) or Trinity Ghoul (Energy Bow)",
+      "desc": "Coldheart prints nonstop Ionic Traces on sustained hits; Trinity Ghoul annihilates red-bar rooms."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Vesper's Host / Master Dungeon)",
+      "desc": "Maxes Resilience and Discipline for rapid Rift and Pulse Grenade uptime."
+    },
+    "legendaries": [
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Non-Denouement \u2014 Dragonfly + Voltshot",
+      "Crux Termination IV \u2014 Reconstruction + Explosive Light"
+    ],
+    "aspects": "Arc Soul + Electrostatic Mind",
+    "fragments": [
+      "Spark of Ions \u2014 Defeating Jolted targets creates an Ionic Trace",
+      "Spark of Discharge \u2014 Arc weapon kills create Ionic Traces",
+      "Spark of Shock \u2014 Arc grenades Jolt targets",
+      "Spark of Beacons \u2014 Arc Special kills while Amplified blind nearby enemies"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Special Ammo Finder",
+      "Arms: Firepower + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Innervation + Arc Weapon Surge",
+      "Class Item: Reaper + Distribution + Bomber"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Drop an Arc Soul Rift \u2192 throw a Jolting Pulse Grenade \u2192 fry targets with Coldheart to flood the floor with supercharged Ionic Traces."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Arc",
+    "goals": [
+      "boss dps",
+      "ability spam"
+    ],
+    "title": "Geomag Stabilizers Chaos Reach Warlock",
+    "exoticArmor": {
+      "name": "Geomag Stabilizers (Legs)",
+      "desc": "Extends Chaos Reach duration on hits and tops off Super energy whenever you pick up Ionic Traces."
+    },
+    "exoticWeapon": {
+      "name": "Delicate Tomb (Energy Fusion) or Coldheart (Energy Trace Rifle)",
+      "desc": "Delicate Tomb creates Ionic Traces on every multikill and jolts targets after pickup."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Balances Resilience, Discipline, and Intellect for nonstop Chaos Reach beams."
+    },
+    "legendaries": [
+      "Crux Termination IV \u2014 Reconstruction + Explosive Light",
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Prosecutor \u2014 Dragonfly + Voltshot"
+    ],
+    "aspects": "Electrostatic Mind + Ionic Sentry (or Arc Soul)",
+    "fragments": [
+      "Spark of Ions \u2014 Jolted kills create Ionic Traces",
+      "Spark of Discharge \u2014 Arc weapon kills create Ionic Traces",
+      "Spark of Magnitude \u2014 Longer Pulse/Storm grenades",
+      "Spark of Shock \u2014 Grenades Jolt"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Intellect / Super",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Ashes to Assets + Harmonic Siphon",
+      "Arms: Arc Loader + Dexterity",
+      "Chest: 2x Arc Reserve Mods + Concussive Dampener",
+      "Legs: 3x Arc Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Distribution"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Generate Ionic Traces nonstop with Delicate Tomb/Voltshot \u2192 every trace tops off Chaos Reach via Geomags \u2192 beam bosses and Champions repeatedly."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Arc",
+    "goals": [
+      "crowd control",
+      "survivability"
+    ],
+    "title": "Vesper of Radius Blind & Rift Stormcaller",
+    "exoticArmor": {
+      "name": "Vesper of Radius (Chest)",
+      "desc": "Rifts emit Arc shockwaves that Blind and Jolt enemies when surrounded; drastically speeds up Rift recharge."
+    },
+    "exoticWeapon": {
+      "name": "Riskrunner (Energy SMG) or Trinity Ghoul (Energy Bow)",
+      "desc": "Riskrunner grants incoming Arc DR and infinite ammo while you play aggressively in crowds."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Vesper's Host + 2pc Artifice)",
+      "desc": "Maximizes Resilience and Recovery so your Rift is always ready in dangerous rooms."
+    },
+    "legendaries": [
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Forbearance (Wave Frame GL) \u2014 Ambitious Assassin + Chain Reaction",
+      "Hullabaloo \u2014 Voltshot + Chain Reaction"
+    ],
+    "aspects": "Arc Soul + Electrostatic Mind",
+    "fragments": [
+      "Spark of Beacons \u2014 Arc Special kills while Amplified blind nearby enemies",
+      "Spark of Resistance \u2014 Extra DR while surrounded",
+      "Spark of Ions \u2014 Ionic Traces on Jolted kills",
+      "Spark of Shock \u2014 Jolting grenades"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Recovery / Class",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Bolstering Detonation + Focusing Strike",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Insulation + Arc Weapon Surge",
+      "Class Item: Reaper + Utility Kickstart + Distribution"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Run into a dense crowd and cast Rift \u2192 Vesper shockwaves Blind and wipe nearby adds \u2192 kill blinded enemies for Ionic Traces and drop another Rift immediately."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Stasis",
+    "goals": [
+      "crowd control",
+      "survivability"
+    ],
+    "title": "Rime-Coat Raiment Double-Turret Shadebinder",
+    "exoticArmor": {
+      "name": "Rime-coat Raiment (Chest)",
+      "desc": "Surrounds your Bleak Watcher turret with Stasis crystals, fires extra icicles, and grants Frost Armor."
+    },
+    "exoticWeapon": {
+      "name": "Wicked Implement (Kinetic Scout) or Verglas Curve (Kinetic Bow)",
+      "desc": "Wicked Implement slows/freezes and creates Stasis Shards; Verglas stacks extra crystal walls."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Activates Revenant seasonal finisher/DR bonuses alongside Frost Armor."
+    },
+    "legendaries": [
+      "Appetence (Trace Rifle) \u2014 Demolitionist + Killing Tally",
+      "Live Fire / Bold Endings \u2014 Headstone + Rimestealer",
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch"
+    ],
+    "aspects": "Bleak Watcher + Iceflare Bolts",
+    "fragments": [
+      "Whisper of Rime \u2014 Max Frost Armor stacks & duration",
+      "Whisper of Shards \u2014 Shattering crystals boosts grenade recharge",
+      "Whisper of Fissures \u2014 Larger shatter explosions",
+      "Whisper of Chains \u2014 Bonus DR near frozen targets"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Firepower + Grenade Kickstart",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Innervation + Stasis Weapon Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Slayer Baron Apothecary Satchel",
+      "perks": [
+        "Col 2 \u2014 One With Frost: Frost Armor boosts Stasis weapon reload speed and stability.",
+        "Col 3 \u2014 Wind Chill: Rapid Stasis weapon precision hits grant Frost Armor stacks.",
+        "Col 4 \u2014 Hail the Storm: Shattering Stasis crystals releases damaging/slowing ice shards.",
+        "Col 5 \u2014 Brain Freeze & Served Cold: Frozen enemies emit slowing fog; Stasis Shards restore class energy."
+      ]
+    },
+    "loop": "Throw Bleak Watcher into a choke point \u2192 stand inside the Rime-coat crystal ring for Frost Armor and extra icicles \u2192 shatter crystals to spam your next turret."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Stasis",
+    "goals": [
+      "ability spam",
+      "crowd control"
+    ],
+    "title": "Osmiomancy Double-Coldsnap Shadebinder",
+    "exoticArmor": {
+      "name": "Osmiomancy Gloves (Gauntlets)",
+      "desc": "Grants two Coldsnap Grenade charges and refunds energy directly when Coldsnaps hit or freeze targets."
+    },
+    "exoticWeapon": {
+      "name": "Ager's Scepter (Special Trace Rifle) or Verglas Curve (Kinetic Bow)",
+      "desc": "Ager's Scepter freezes whole rooms and shreds majors with its Super-consuming beam."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Pushes Resilience and Discipline to 100 for nonstop Coldsnap and turret spam."
+    },
+    "legendaries": [
+      "Eyasluna / Bold Endings \u2014 Headstone + Rimestealer",
+      "Deliverance (Fusion Rifle) \u2014 Demolitionist + Chill Clip",
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch"
+    ],
+    "aspects": "Iceflare Bolts + Bleak Watcher",
+    "fragments": [
+      "Whisper of Torment \u2014 Taking damage grants grenade energy",
+      "Whisper of Fissures \u2014 Larger shatter damage",
+      "Whisper of Shards \u2014 Crystal shatter boosts grenade regen",
+      "Whisper of Chains \u2014 DR near frozen targets"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Special Ammo Finder",
+      "Arms: Firepower + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Innervation + Recuperation + Stasis Weapon Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Direct-impact a major with Coldsnap Grenade to refund energy immediately \u2192 Iceflare Bolts chains freezes across the room \u2192 shatter everything with Ager's Scepter."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Stasis",
+    "goals": [
+      "ad clear",
+      "boss dps"
+    ],
+    "title": "Mantle of Battle Harmony Ager's Scepter Warlock",
+    "exoticArmor": {
+      "name": "Mantle of Battle Harmony (Chest)",
+      "desc": "Stasis weapon kills rapidly build Super energy; once Super is full, gain a free x4 Stasis Weapon Surge."
+    },
+    "exoticWeapon": {
+      "name": "Ager's Scepter (Special Trace Rifle)",
+      "desc": "Its catalyst mode drains your full Super to fire a hyper-buffed freezing laser for massive boss/major DPS."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Optimizes Resilience, Discipline, and Intellect around Ager's Scepter catalyst uptime."
+    },
+    "legendaries": [
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch",
+      "Palmyra-B \u2014 Auto-Loading + Chill Clip",
+      "Bold Endings \u2014 Headstone + Rimestealer"
+    ],
+    "aspects": "Glacial Harvest (Stasis Shards) + Iceflare Bolts",
+    "fragments": [
+      "Whisper of Fissures \u2014 Bigger shatters",
+      "Whisper of Rime \u2014 Max Frost Armor",
+      "Whisper of Hedrons \u2014 Stat bumps on freeze",
+      "Whisper of Conduction \u2014 Shards track to you"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Intellect / Super",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Special Ammo Finder",
+      "Arms: Stasis Loader + Dexterity",
+      "Chest: 2x Stasis Reserve Mods + Concussive Dampener",
+      "Legs: 2x Stasis Weapon Surge + Recuperation",
+      "Class Item: Time Dilation + Reaper + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Farm red-bars with Ager's Scepter to fill your Super in seconds \u2192 keep it full for the Mantle damage buff on waves \u2192 activate Will Given Form catalyst to melt bosses and Champions."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Prismatic",
+    "goals": [
+      "ability spam",
+      "survivability",
+      "crowd control"
+    ],
+    "title": "Getaway Artist Devour & Turret Prismatic Warlock",
+    "exoticArmor": {
+      "name": "Getaway Artist (Gauntlets)",
+      "desc": "Consume Storm Grenade to gain Amplified, an Arc Soul, AND spawn a Bleak Watcher turret simultaneously."
+    },
+    "exoticWeapon": {
+      "name": "Khvostov 7G-0X (Kinetic Auto) or Microcosm (Heavy Trace)",
+      "desc": "Khvostov builds both Light and Dark Transcendence bars rapidly; Microcosm melts bosses post-Super."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Pale Heart / Master Dungeon Mix)",
+      "desc": "Tunable +3 slots keep Resilience, Discipline, and Recovery high for nonstop turret consumption."
+    },
+    "legendaries": [
+      "The Call \u2014 Demolitionist + One for All",
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch"
+    ],
+    "aspects": "Feed the Void + Bleak Watcher",
+    "fragments": [
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Purpose \u2014 Orbs grant elemental buff matching your Super",
+      "Facet of Dominance \u2014 Void grenades Weaken; Arc grenades Jolt",
+      "Facet of Balance \u2014 Light/Dark kills refund opposite ability energy"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Kinetic/Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Firepower + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Innervation + Matching Weapon Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Consume Storm Grenade for Arc Soul + Bleak Watcher + Amplified \u2192 turret kills trigger Devour \u2192 spray Lost Signal & The Call to fill Transcendence."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Prismatic",
+    "goals": [
+      "ad clear",
+      "ability spam"
+    ],
+    "title": "Solipsism Lightning-Surge Prismatic Warlock",
+    "exoticArmor": {
+      "name": "Solipsism (Exotic Class Item: Inmost Light + Synthoceps)",
+      "desc": "Spirit of Inmost Light supercharges cooldowns while Synthoceps boosts Lightning Surge slide-melee damage massively."
+    },
+    "exoticWeapon": {
+      "name": "Khvostov 7G-0X or Buried Bloodline",
+      "desc": "Builds Transcendence energy quickly while keeping Devour active."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Optimizes Resilience, Strength, and Discipline around your Solipsism roll."
+    },
+    "legendaries": [
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "The Call \u2014 Lead from Gold + One for All",
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot"
+    ],
+    "aspects": "Feed the Void + Lightning Surge (3 Arcane Needle charges)",
+    "fragments": [
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Balance \u2014 Light/Dark kills refund opposite ability energy",
+      "Facet of Dawn \u2014 Powered melee makes you Radiant",
+      "Facet of Purpose \u2014 Elemental buff on Orb pickup"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Invigoration + Arc Surge",
+      "Class Item: Reaper + Outreach + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Slide-melee Lightning Surge into packs to wipe them and trigger Devour \u2192 swap to Lost Signal to charge Transcendence \u2192 go Transcendent for nonstop triple Lightning Surge resets."
+  },
+  {
+    "class": "Warlock",
+    "subclass": "Prismatic",
+    "goals": [
+      "boss dps",
+      "survivability"
+    ],
+    "title": "Solipsism Star-Eater Nova Bomb DPS Warlock",
+    "exoticArmor": {
+      "name": "Solipsism (Exotic Class Item: Apothesis/Osmiomancy + Star-Eater)",
+      "desc": "Spirit of Star-Eater boosts Nova Bomb/Song of Flame damage by up to 70% at x6 Feast of Light."
+    },
+    "exoticWeapon": {
+      "name": "Microcosm (Heavy Trace Rifle) or Still Hunt (Energy Sniper)",
+      "desc": "Microcosm gets a massive bonus damage buff immediately after casting your Star-Eater Super."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Salvations Edge / Master Dungeon)",
+      "desc": "Pushes Resilience, Discipline, and Intellect with spare slots for triple Weapon Surges."
+    },
+    "legendaries": [
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "The Call \u2014 Lead from Gold + One for All"
+    ],
+    "aspects": "Feed the Void + Hellion",
+    "fragments": [
+      "Facet of Dominance \u2014 Weakening Void grenades",
+      "Facet of Purpose \u2014 Elemental buff on Orb pickup",
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Courage \u2014 Light abilities deal bonus damage to Darkness-debuffed targets"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Intellect / Super"
+    ],
+    "armorMods": [
+      "Helmet: Heavy Ammo Finder + Harmonic Siphon",
+      "Arms: Loader + Dexterity (matching Heavy)",
+      "Chest: 2x Reserve Mods + Concussive Dampener",
+      "Legs: 3x Elemental Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Powerful Attraction"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Collect 6 Orbs of Power for max Feast of Light \u2192 tag boss with Lost Signal/weakening grenade \u2192 unleash Star-Eater Nova Bomb \u2192 swap to Microcosm or Bait and Switch Edge Transit."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Strand",
+    "goals": [
+      "survivability",
+      "ad clear",
+      "boss dps"
+    ],
+    "title": "Wishful Ignorance Banner of War Titan",
+    "exoticArmor": {
+      "name": "Wishful Ignorance (Gauntlets)",
+      "desc": "Grants an extra Frenzied Blade charge and refunds melee energy every time Banner of War pulses."
+    },
+    "exoticWeapon": {
+      "name": "Navigator (Special Trace Rifle) or Tractor Cannon (Heavy Shotgun)",
+      "desc": "Navigator grants Woven Mail on demand and spawns Grapple Tangles; Tractor Cannon weakens bosses."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Artifice +3 slots lock in 100 Resilience and 100 Strength for relentless Frenzied Blade uptime."
+    },
+    "legendaries": [
+      "Swordbreaker \u2014 One-Two Punch",
+      "Bequest / Slammer \u2014 Relentless Strikes + Surrounded/Cold Steel",
+      "The Call \u2014 Lead from Gold + Hatchling"
+    ],
+    "aspects": "Banner of War + Into the Fray",
+    "fragments": [
+      "Thread of Warding \u2014 Orbs grant Woven Mail",
+      "Thread of Fury \u2014 Tangle hits grant melee energy",
+      "Thread of Generation \u2014 Damage grants grenade energy",
+      "Thread of Propagation \u2014 Powered melee kills grant Unraveling Rounds"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Invigoration + Strand Weapon Surge",
+      "Class Item: Reaper + Outreach + Distribution"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Get a melee/sword kill to start Banner of War \u2192 destroy a Tangle for Woven Mail and Into the Fray \u2192 weave One-Two Punch blasts into Frenzied Blade strikes."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Strand",
+    "goals": [
+      "crowd control",
+      "survivability"
+    ],
+    "title": "Abeyant Leap Infinite Suspend Berserker",
+    "exoticArmor": {
+      "name": "Abeyant Leap (Legs)",
+      "desc": "Drengr's Lash fires three tracking Suspend waves and grants Woven Mail whenever you suspend a target."
+    },
+    "exoticWeapon": {
+      "name": "Wish-Keeper (Kinetic Bow) or Quicksilver Storm (Kinetic Auto)",
+      "desc": "Wish-Keeper adds extra Suspend traps on kills; Quicksilver prints Tangles."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Pushes Resilience to 100 to minimize Barricade cooldown for nonstop Drengr's Lash waves."
+    },
+    "legendaries": [
+      "Rufus's Fury \u2014 Demolitionist + Hatchling",
+      "Scintillation \u2014 Rewind Rounds + Bait and Switch",
+      "The Call \u2014 Lead from Gold + One for All"
+    ],
+    "aspects": "Drengr's Lash + Into the Fray",
+    "fragments": [
+      "Thread of Continuity \u2014 Longer Suspend and Unravel",
+      "Thread of Mind \u2014 Defeating suspended targets refunds Barricade energy",
+      "Thread of Generation \u2014 Damage grants grenade energy",
+      "Thread of Warding \u2014 Orbs grant Woven Mail"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Melee"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Bolstering Detonation + Focusing Strike",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Insulation + Strand Weapon Surge",
+      "Class Item: Reaper + Utility Kickstart + Distribution"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Pop Barricade to send three Suspend waves across the room and gain instant Woven Mail \u2192 defeat suspended foes to refund Barricade via Thread of Mind \u2192 repeat nonstop."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Strand",
+    "goals": [
+      "boss dps",
+      "ad clear"
+    ],
+    "title": "Synthoceps Grapple-Punch Boss Berserker",
+    "exoticArmor": {
+      "name": "Synthoceps (Gauntlets)",
+      "desc": "Massively buffs Grapple Melee, Frenzied Blade, and Bladefury Super damage when surrounded."
+    },
+    "exoticWeapon": {
+      "name": "Navigator (Special Trace Rifle) or Tractor Cannon (Heavy Shotgun)",
+      "desc": "Fire a Navigator Grapple Tangle on the boss for free infinite Grapple Melees."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Maxes Resilience and Strength while letting you run triple Strand Surges or melee mods."
+    },
+    "legendaries": [
+      "Until Its Return \u2014 Overflow + One-Two Punch",
+      "Swordbreaker \u2014 One-Two Punch",
+      "Scintillation \u2014 Rewind Rounds + Bait and Switch"
+    ],
+    "aspects": "Banner of War + Into the Fray",
+    "fragments": [
+      "Thread of Warding \u2014 Woven Mail on Orb pickup",
+      "Thread of Generation \u2014 Grenade energy on damage",
+      "Thread of Fury \u2014 Melee energy on Tangle hit",
+      "Thread of Ascent \u2014 Activating grenade reloads equipped weapon"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Invigoration + Strand Weapon Surge",
+      "Class Item: Reaper + Outreach + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Build Banner of War x4 \u2192 shoot a Navigator Grapple Tangle directly onto the boss \u2192 loop One-Two Punch shotgun blasts into Grapple Melees with Synthoceps active."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Solar",
+    "goals": [
+      "boss dps",
+      "ad clear"
+    ],
+    "title": "Pyrogale Consecration & Burning Maul Titan",
+    "exoticArmor": {
+      "name": "Pyrogale Gauntlets (Gauntlets)",
+      "desc": "Turns Burning Maul into a one-shot high-DPS slam and adds a Solar cyclone to Consecration."
+    },
+    "exoticWeapon": {
+      "name": "Dragon's Breath (Heavy Rocket) or Tommy's Matchbook (Energy Auto)",
+      "desc": "Dragon's Breath ignites bosses continuously while you drop Pyrogale slams."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Stacks 100 Resilience, high Strength, and spare energy for Solar Surges."
+    },
+    "legendaries": [
+      "Zaouli's Bane \u2014 Explosive Payload + Incandescent",
+      "Aberrant Action \u2014 Heal Clip + Incandescent",
+      "Apex Predator \u2014 Reconstruction + Bait and Switch"
+    ],
+    "aspects": "Sol Invictus + Consecration",
+    "fragments": [
+      "Ember of Ashes \u2014 More Scorch stacks",
+      "Ember of Char \u2014 Ignitions spread Scorch",
+      "Ember of Empyrean \u2014 Solar kills extend Restoration & Radiant",
+      "Ember of Solace \u2014 Longer Radiant & Restoration"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Solar Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Outreach"
+    ],
+    "artifact": {
+      "name": "Queensfoil Censer",
+      "perks": [
+        "Col 2 \u2014 Kindling Trigger: While Radiant, Solar weapons apply Scorch to unscorched combatants.",
+        "Col 3 \u2014 Flint Striker: Rapid Solar precision hits or final blows grant Radiant.",
+        "Col 4 \u2014 Revitalizing Blast: Solar ability damage weakens Champions and bosses.",
+        "Col 5 \u2014 Rays of Precision / Argent Ordnance: Solar precision final blows while Radiant Ignite; Rockets consume Armor Charge for bonus damage & reload."
+      ]
+    },
+    "loop": "Hit enemies with Consecration to spawn a cyclone and Sunspot \u2192 fire Dragon's Breath at bosses \u2192 slam Pyrogale Burning Maul for huge burst damage."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Solar",
+    "goals": [
+      "survivability",
+      "ad clear"
+    ],
+    "title": "Loreley Splendor Unkillable Sunspot Titan",
+    "exoticArmor": {
+      "name": "Loreley Splendor Helm (Helmet)",
+      "desc": "Automatically drops a healing Sunspot with Restoration whenever you become critically wounded or pop Barricade."
+    },
+    "exoticWeapon": {
+      "name": "Tommy's Matchbook (Energy Auto) or Sunshot (Energy Hand Cannon)",
+      "desc": "Sunspots heal through Tommy's self-burn while triggering nonstop ignitions."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Maxes Resilience to keep emergency Barricades/Sunspots ready at all times."
+    },
+    "legendaries": [
+      "Aberrant Action \u2014 Heal Clip + Incandescent",
+      "Apex Predator \u2014 Reconstruction + Bait and Switch",
+      "Zaouli's Bane \u2014 Explosive Payload + Incandescent"
+    ],
+    "aspects": "Sol Invictus + Roaring Flames",
+    "fragments": [
+      "Ember of Empyrean \u2014 Solar kills extend Restoration",
+      "Ember of Solace \u2014 Longer Restoration & Radiant",
+      "Ember of Torches \u2014 Hammer hits make you Radiant",
+      "Ember of Ashes \u2014 More Scorch stacks"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Melee"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + 2x Elemental Resistances",
+      "Legs: Recuperation + Better Already + Solar Surge",
+      "Class Item: Reaper + Powerful Attraction + Utility Kickstart"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Toss Throwing Hammer to spawn a Sunspot and stack Roaring Flames \u2192 hold down Tommy's Matchbook/Sunshot to extend Restoration forever."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Solar",
+    "goals": [
+      "ability spam",
+      "crowd control"
+    ],
+    "title": "Ashen Wake Fusion-Grenade Spam Sunbreaker",
+    "exoticArmor": {
+      "name": "Ashen Wake (Gauntlets)",
+      "desc": "Fusion Grenades explode instantly on impact and refund grenade energy based on enemies defeated."
+    },
+    "exoticWeapon": {
+      "name": "Polaris Lance (Energy Scout) or Dragon's Breath (Heavy Rocket)",
+      "desc": "Polaris Lance safely triggers ignitions from afar when grenades are on cooldown."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Prioritizes Resilience and Discipline to throw nonstop instant-detonating Fusion Grenades."
+    },
+    "legendaries": [
+      "Zaouli's Bane \u2014 Explosive Payload + Incandescent",
+      "Aberrant Action \u2014 Heal Clip + Incandescent",
+      "Apex Predator \u2014 Reconstruction + Bait and Switch"
+    ],
+    "aspects": "Sol Invictus + Roaring Flames",
+    "fragments": [
+      "Ember of Ashes \u2014 More Scorch stacks",
+      "Ember of Searing \u2014 Firesprites & melee energy",
+      "Ember of Empyrean \u2014 Extends Restoration & Radiant",
+      "Ember of Resolve \u2014 Solar grenade kills Cure you"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Melee"
+    ],
+    "armorMods": [
+      "Helmet: Ashes to Assets + Harmonic Siphon",
+      "Arms: Firepower + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Innervation + Recuperation + Solar Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Build Roaring Flames x3 \u2192 spam instant-explode Fusion Grenades that Cure you and spawn Sunspots while refunding themselves on kills."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Void",
+    "goals": [
+      "survivability",
+      "boss dps"
+    ],
+    "title": "No Backup Plans Overshield Shotgun Sentinel",
+    "exoticArmor": {
+      "name": "No Backup Plans (Gauntlets)",
+      "desc": "Shotgun rapid kills grant a Void Overshield; while you have an Overshield, Shotguns deal +35% bonus damage."
+    },
+    "exoticWeapon": {
+      "name": "Conditional Finality (Kinetic Shotgun) or Slayer's Fang (Special Shotgun)",
+      "desc": "Conditional Finality freezes/ignites Champions while triggering constant Void Overshields."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Iron Banner + 2pc Artifice)",
+      "desc": "Pushes Resilience to 100 for backup Bastion Barricades."
+    },
+    "legendaries": [
+      "Recluse / Riposte \u2014 Repulsor Brace + Destabilizing Rounds",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "Lost Signal \u2014 Auto-Loading + Demolitionist"
+    ],
+    "aspects": "Bastion + Offensive Bulwark",
+    "fragments": [
+      "Echo of Starvation \u2014 Orbs/Void Breaches grant Devour",
+      "Echo of Persistence \u2014 Longer Void Overshield & Devour",
+      "Echo of Instability \u2014 Volatile Rounds on grenade kill",
+      "Echo of Harvest \u2014 Weakened kills drop Orb + Void Breach"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Melee"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Void Weapon Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Pop Bastion Barricade for an instant Void Overshield \u2192 charge in with Conditional Finality or Legend of Acrius at +35% damage while kills refresh your shield."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Void",
+    "goals": [
+      "crowd control",
+      "ability spam"
+    ],
+    "title": "Second Chance Anti-Barrier Weaken Sentinel",
+    "exoticArmor": {
+      "name": "Second Chance (Gauntlets)",
+      "desc": "Grants two Shield Throw charges that pierce Barrier Champion shields and apply Weaken on hit."
+    },
+    "exoticWeapon": {
+      "name": "Buried Bloodline (Special Sidearm) or Collective Obligation (Energy Pulse)",
+      "desc": "Spreads Weaken/Volatile while keeping Devour active nonstop."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Maxes Resilience, Strength, and Discipline for double weakening shields."
+    },
+    "legendaries": [
+      "Repulsor Brace + Destabilizing Rounds SMG/Auto",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "Commemoration \u2014 Reconstruction + Killing Tally"
+    ],
+    "aspects": "Controlled Demolition (Volatile heals) + Bastion",
+    "fragments": [
+      "Echo of Undermining \u2014 Weakening grenades",
+      "Echo of Harvest \u2014 Orb + Void Breach on weakened kills",
+      "Echo of Starvation \u2014 Devour on pickup",
+      "Echo of Persistence \u2014 Longer buffs"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Invigoration + Recuperation + Void Surge",
+      "Class Item: Reaper + Outreach + Distribution"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Toss Shield Throw to break Barrier shields, Weaken, and apply Volatile \u2192 Controlled Demolition explosions heal you and your team while Devour refills grenades."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Void",
+    "goals": [
+      "ad clear",
+      "ability spam"
+    ],
+    "title": "Doom Fang Pauldron Void-Ability Sentinel",
+    "exoticArmor": {
+      "name": "Doom Fang Pauldron (Gauntlets)",
+      "desc": "Void melee kills grant huge Super energy and x4 Void Weapon Surge; Shield Throw hits extend Sentinel Shield."
+    },
+    "exoticWeapon": {
+      "name": "Graviton Lance (Energy Pulse) or Fighting Lion (Primary GL)",
+      "desc": "Graviton Lance scales wildly with Doom Fang's free x4 Void Weapon Surge."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Optimizes Resilience, Strength, and Discipline."
+    },
+    "legendaries": [
+      "Commemoration \u2014 Reconstruction + Killing Tally",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "Lost Signal \u2014 Auto-Loading + Demolitionist"
+    ],
+    "aspects": "Controlled Demolition + Offensive Bulwark",
+    "fragments": [
+      "Echo of Instability \u2014 Volatile Rounds on grenade kill",
+      "Echo of Starvation \u2014 Devour",
+      "Echo of Persistence \u2014 Longer buffs",
+      "Echo of Exchange \u2014 Melee kills grant grenade energy"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Orbs of Restoration",
+      "Class Item: Time Dilation + Reaper + Outreach"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Get a Void melee kill to trigger x4 Void Surge and ~20% Super \u2192 shred rooms with Graviton Lance \u2192 cast Sentinel Shield and extend it indefinitely with Shield Throws."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Arc",
+    "goals": [
+      "boss dps",
+      "ability spam"
+    ],
+    "title": "Hazardous Propulsion Bolt-Charge Striker",
+    "exoticArmor": {
+      "name": "Hazardous Propulsion (Chest)",
+      "desc": "Precision hits load Exodus Rockets; casting Barricade fires them and buffs all Rocket/Missile damage."
+    },
+    "exoticWeapon": {
+      "name": "Grand Overture (Heavy MG) or Cloudstrike (Energy Sniper)",
+      "desc": "Grand Overture's missile volley gets massively buffed by Hazardous Propulsion."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Vesper's Host / Master Dungeon)",
+      "desc": "Free +3 stat slots push Resilience to 100 for faster Storm's Keep Barricades."
+    },
+    "legendaries": [
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Crux Termination IV \u2014 Reconstruction + Explosive Light",
+      "Prosecutor \u2014 Dragonfly + Voltshot"
+    ],
+    "aspects": "Storm's Keep (Bolt Charge Barricade) + Knockout",
+    "fragments": [
+      "Spark of Discharge \u2014 Ionic Traces on Arc weapon kills",
+      "Spark of Shock \u2014 Grenades Jolt",
+      "Spark of Magnitude \u2014 Longer lingering grenades",
+      "Spark of Resistance \u2014 DR while surrounded"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Arc Loader + Dexterity",
+      "Chest: 2x Arc Reserve Mods + Concussive Dampener",
+      "Legs: 3x Arc Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Bomber"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Load Exodus Rockets with precision hits \u2192 drop Storm's Keep Barricade to fire rockets and build Bolt Charge \u2192 unload buffed Grand Overture volleys."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Arc",
+    "goals": [
+      "boss dps",
+      "survivability"
+    ],
+    "title": "Cuirass of the Falling Star Thundercrash Titan",
+    "exoticArmor": {
+      "name": "Cuirass of the Falling Star (Chest)",
+      "desc": "Dramatically increases Thundercrash impact damage and grants an Overshield after landing."
+    },
+    "exoticWeapon": {
+      "name": "Cloudstrike (Energy Sniper) or Legend of Acrius (Heavy Shotgun)",
+      "desc": "High-burst boss weapons to pair with Thundercrash windows."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Balances Resilience, Intellect, and Discipline for rapid Thundercrash uptime."
+    },
+    "legendaries": [
+      "Crux Termination IV \u2014 Reconstruction + Explosive Light",
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Prosecutor \u2014 Dragonfly + Voltshot"
+    ],
+    "aspects": "Storm's Keep + Knockout",
+    "fragments": [
+      "Spark of Ions \u2014 Ionic Traces on Jolted kills",
+      "Spark of Discharge \u2014 Ionic Traces on Arc weapon kills",
+      "Spark of Resistance \u2014 DR while surrounded",
+      "Spark of Shock \u2014 Grenades Jolt"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Intellect / Super",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Heavy Ammo Finder + Harmonic Siphon",
+      "Arms: Arc Loader + Dexterity",
+      "Chest: 2x Arc Reserve Mods + Concussive Dampener",
+      "Legs: 3x Arc Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Distribution"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Build Bolt Charge behind Storm's Keep \u2192 launch a Cuirass Thundercrash directly into the boss \u2192 follow up with Surge-boosted Arc Heavy."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Arc",
+    "goals": [
+      "ad clear",
+      "crowd control"
+    ],
+    "title": "Point-Contact Cannon Brace Thunderclap Striker",
+    "exoticArmor": {
+      "name": "Point-Contact Cannon Brace (Gauntlets)",
+      "desc": "Supercharges Thunderclap with lightning strikes that Jolt targets and refunds melee energy on kills."
+    },
+    "exoticWeapon": {
+      "name": "Trinity Ghoul (Energy Bow) or Monte Carlo (Kinetic Auto)",
+      "desc": "Monte Carlo guarantees nonstop Thunderclaps; Trinity Ghoul handles red-bars."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Optimizes Resilience and Strength for non-stop charging punches."
+    },
+    "legendaries": [
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Forbearance \u2014 Ambitious Assassin + Chain Reaction",
+      "Hullabaloo \u2014 Voltshot + Chain Reaction"
+    ],
+    "aspects": "Knockout + Touch of Thunder",
+    "fragments": [
+      "Spark of Resistance \u2014 DR while charging Thunderclap",
+      "Spark of Feedback \u2014 Bonus melee damage after taking melee hits",
+      "Spark of Ions \u2014 Ionic Traces on Jolted kills",
+      "Spark of Shock \u2014 Grenades Jolt"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Invigoration + Arc Surge",
+      "Class Item: Reaper + Outreach + Distribution"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Hold Thunderclap in front of a wave \u2192 release to call down Jolting lightning bolts that wipe the room, heal via Knockout, and refund your melee."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Stasis",
+    "goals": [
+      "survivability",
+      "crowd control"
+    ],
+    "title": "Icefall Mantle Max Frost Armor Behemoth",
+    "exoticArmor": {
+      "name": "Icefall Mantle (Gauntlets)",
+      "desc": "Replaces Barricade with instant max Frost Armor stacks and freezes/slows nearby enemies."
+    },
+    "exoticWeapon": {
+      "name": "Wicked Implement (Kinetic Scout) or Salvation's Grip (Heavy GL)",
+      "desc": "Wicked Implement generates Stasis Shards cleanly from range."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Combines Revenant finisher/DR set synergy with constant Frost Armor."
+    },
+    "legendaries": [
+      "Bold Endings / Krait \u2014 Headstone + Rimestealer",
+      "Indebted Kindness for fast crystal shattering",
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch"
+    ],
+    "aspects": "Tectonic Harvest + Diamond Lance",
+    "fragments": [
+      "Whisper of Rime \u2014 Max Frost Armor stacks & duration",
+      "Whisper of Shards \u2014 Shattering crystals boosts grenade regen",
+      "Whisper of Fissures \u2014 Larger shatter explosions",
+      "Whisper of Chains \u2014 Extra DR near frozen targets"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Firepower + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Innervation + Stasis Weapon Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Slayer Baron Apothecary Satchel",
+      "perks": [
+        "Col 2 \u2014 One With Frost: Frost Armor boosts Stasis weapon reload speed and stability.",
+        "Col 3 \u2014 Wind Chill: Rapid Stasis weapon precision hits grant Frost Armor stacks.",
+        "Col 4 \u2014 Hail the Storm: Shattering Stasis crystals releases damaging/slowing ice shards.",
+        "Col 5 \u2014 Brain Freeze & Served Cold: Frozen enemies emit slowing fog; Stasis Shards restore class energy."
+      ]
+    },
+    "loop": "Pop Icefall Mantle for instant Frost Armor \u2192 shatter Glacier crystals and frozen foes to spawn shards and chain Diamond Lances."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Stasis",
+    "goals": [
+      "crowd control",
+      "ability spam"
+    ],
+    "title": "Cadmus Ridge Lancecap Diamond Lance Titan",
+    "exoticArmor": {
+      "name": "Cadmus Ridge Lancecap (Helmet)",
+      "desc": "Precision hits behind a Rally Barricade spawn Diamond Lances right next to you."
+    },
+    "exoticWeapon": {
+      "name": "Wicked Implement (Kinetic Scout) or Verglas Curve (Kinetic Bow)",
+      "desc": "Turns precision lane play into nonstop freezing lances."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Maxes Resilience and Discipline for back-to-back Rally Barricades."
+    },
+    "legendaries": [
+      "Bold Endings \u2014 Headstone + Rimestealer",
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch",
+      "Deliverance \u2014 Demolitionist + Chill Clip"
+    ],
+    "aspects": "Diamond Lance + Tectonic Harvest",
+    "fragments": [
+      "Whisper of Rime \u2014 Max Frost Armor",
+      "Whisper of Fissures \u2014 Larger shatter damage",
+      "Whisper of Shards \u2014 Crystal shatter grenade regen",
+      "Whisper of Hedrons \u2014 Stat bumps on freeze"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Recovery / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Special Ammo Finder",
+      "Arms: Stasis Loader + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Stasis Weapon Surge",
+      "Class Item: Reaper + Utility Kickstart + Bomber"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Drop Rally Barricade \u2192 land precision hits with Wicked Implement to spawn Diamond Lances \u2192 hurl lances to freeze entire waves from safety."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Stasis",
+    "goals": [
+      "ad clear",
+      "boss dps"
+    ],
+    "title": "Hoarfrost-Z Crystal-Wall Shatter Behemoth",
+    "exoticArmor": {
+      "name": "Hoarfrost-Z (Chest)",
+      "desc": "Turns Barricade into a wall of Stasis crystals that grants reload speed and buffs weapon stability."
+    },
+    "exoticWeapon": {
+      "name": "Salvation's Grip (Heavy GL)",
+      "desc": "Floods rooms and boss feet with Stasis crystals for massive shatter burst damage."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Boosts shatter survivability and finisher sustainability."
+    },
+    "legendaries": [
+      "Krait / Bold Endings \u2014 Headstone + Rimestealer",
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch",
+      "Indebted Kindness for fast shatters"
+    ],
+    "aspects": "Tectonic Harvest + Howl of the Storm",
+    "fragments": [
+      "Whisper of Fissures \u2014 Larger shatter damage",
+      "Whisper of Shards \u2014 Crystal shatter grenade regen",
+      "Whisper of Rime \u2014 Max Frost Armor",
+      "Whisper of Conduction \u2014 Shards track to you"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Melee"
+    ],
+    "armorMods": [
+      "Helmet: Heavy Ammo Finder + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: 2x Stasis Reserve Mods + Concussive Dampener",
+      "Legs: 2x Stasis Weapon Surge + Recuperation",
+      "Class Item: Reaper + Utility Kickstart + Bomber"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Drop Hoarfrost-Z crystal wall + Glacier Grenade + Salvation's Grip volley \u2192 shatter everything at once for enormous burst damage and max Frost Armor."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Prismatic",
+    "goals": [
+      "ability spam",
+      "ad clear",
+      "boss dps"
+    ],
+    "title": "Stoicism Consecration Slam Prismatic Titan",
+    "exoticArmor": {
+      "name": "Stoicism (Exotic Class Item: Inmost Light + Synthoceps)",
+      "desc": "Inmost Light supercharges cooldowns while Synthoceps boosts triple Consecration slam damage."
+    },
+    "exoticWeapon": {
+      "name": "Tractor Cannon (Heavy) or Khvostov 7G-0X (Kinetic Auto)",
+      "desc": "Khvostov charges Transcendence rapidly; Tractor Cannon weakens bosses before slams."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Keeps Resilience, Strength, and Discipline maxed around your Stoicism roll."
+    },
+    "legendaries": [
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "The Call \u2014 Lead from Gold + One for All",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch"
+    ],
+    "aspects": "Consecration + Knockout",
+    "fragments": [
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Ruin \u2014 Larger, stronger Solar Ignitions",
+      "Facet of Purpose \u2014 Elemental buff on Orb pickup",
+      "Facet of Balance \u2014 Light/Dark kills refund opposite ability energy"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Invigoration + Solar/Kinetic Surge",
+      "Class Item: Reaper + Outreach + Distribution"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Slide-slam Consecration into crowds to wipe them with ignitions and heal via Knockout \u2192 spray Lost Signal \u2192 pop Transcendence for nonstop Consecration resets."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Prismatic",
+    "goals": [
+      "boss dps",
+      "survivability"
+    ],
+    "title": "Stoicism Star-Eater Twilight Arsenal Titan",
+    "exoticArmor": {
+      "name": "Stoicism (Exotic Class Item: Eternal Warrior + Star-Eater)",
+      "desc": "Star-Eater buffs Twilight Arsenal by up to 70% while Eternal Warrior gives x4 Void Surge after."
+    },
+    "exoticWeapon": {
+      "name": "Microcosm (Heavy Trace) or Tractor Cannon",
+      "desc": "Huge boss burst right after Twilight Arsenal weakens the target."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Optimizes Resilience, Discipline, and Intellect for boss DPS phases."
+    },
+    "legendaries": [
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "The Call \u2014 Lead from Gold + One for All"
+    ],
+    "aspects": "Knockout + Drengr's Lash (or Unbreakable)",
+    "fragments": [
+      "Facet of Purpose \u2014 Overshield/Restoration on Orb pickup",
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Courage \u2014 Bonus Light ability damage to Darkness-debuffed targets",
+      "Facet of Dawn \u2014 Radiant on melee hit"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Intellect / Super",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Heavy Ammo Finder + Harmonic Siphon",
+      "Arms: Void Loader + Dexterity",
+      "Chest: 2x Void Reserve Mods + Concussive Dampener",
+      "Legs: 3x Void Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Powerful Attraction"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Gather 6 Orbs for x6 Feast of Light \u2192 throw Star-Eater Twilight Arsenal to weaken the boss \u2192 unload Edge Transit with free x4 Void Surge."
+  },
+  {
+    "class": "Titan",
+    "subclass": "Prismatic",
+    "goals": [
+      "crowd control",
+      "survivability"
+    ],
+    "title": "Abeyant/Unbreakable Suspend Tank Titan",
+    "exoticArmor": {
+      "name": "Stoicism (Exotic Class Item: Abeyant + Horn/Bear)",
+      "desc": "Pairs tracking Suspend waves with Woven Mail and Barricade utility for maximum frontline safety."
+    },
+    "exoticWeapon": {
+      "name": "Khvostov 7G-0X or Wish-Keeper",
+      "desc": "Easy ranged Suspend traps and rapid Transcendence building."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Stacks Revenant finisher DR on top of Woven Mail."
+    },
+    "legendaries": [
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "The Call \u2014 Lead from Gold + One for All",
+      "Commemoration \u2014 Reconstruction + Killing Tally"
+    ],
+    "aspects": "Drengr's Lash + Unbreakable (blocking shield + Void blast)",
+    "fragments": [
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Hope \u2014 Faster Barricade while holding an elemental buff",
+      "Facet of Purpose \u2014 Elemental buff on Orb pickup",
+      "Facet of Ruin \u2014 Larger Shatters/Ignitions"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Strength / Melee"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Bolstering Detonation + Focusing Strike",
+      "Chest: Concussive Dampener + 2x Elemental Resistances",
+      "Legs: Recuperation + Insulation + Better Already",
+      "Class Item: Reaper + Utility Kickstart + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Pop Barricade to suspend waves and gain Woven Mail \u2192 block incoming fire with Unbreakable to generate Orbs \u2192 blast enemies back with a huge Void shockwave."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Strand",
+    "goals": [
+      "survivability",
+      "crowd control",
+      "ability spam"
+    ],
+    "title": "Cyrtarachne Grapple & Woven Mail Hunter",
+    "exoticArmor": {
+      "name": "Cyrtarachne's Facade (Helmet)",
+      "desc": "Grants Woven Mail (45% DR) and flinch resist every single time you Grapple."
+    },
+    "exoticWeapon": {
+      "name": "Quicksilver Storm (Kinetic Auto) or Final Warning (Kinetic Sidearm)",
+      "desc": "Quicksilver spawns Tangles on grenade kills; Final Warning shreds Unraveled groups."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Balances Mobility, Resilience, and Discipline so Grapple never stalls."
+    },
+    "legendaries": [
+      "The Call \u2014 Demolitionist + Hatchling",
+      "Scintillation \u2014 Rewind Rounds + Bait and Switch",
+      "Rufus's Fury \u2014 Demolitionist + Hatchling"
+    ],
+    "aspects": "Whirling Maelstrom + Threaded Specter",
+    "fragments": [
+      "Thread of Generation \u2014 Damage refills Grapple energy",
+      "Thread of Warding \u2014 Orbs grant Woven Mail",
+      "Thread of Fury \u2014 Tangle hits refund Threaded Spike",
+      "Thread of Transmutation \u2014 Weapon kills with Woven Mail spawn Tangles"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Mobility / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Innervation + Strand Weapon Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Grapple into action for instant Woven Mail \u2192 toss Threaded Spike to sever and spawn a Tangle \u2192 shoot it to launch Whirling Maelstrom."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Strand",
+    "goals": [
+      "ad clear",
+      "ability spam"
+    ],
+    "title": "Foetracer Whirling Maelstrom Strand Hunter",
+    "exoticArmor": {
+      "name": "Foetracer (Helmet)",
+      "desc": "Damaging a major/boss with a Strand ability grants x4 Strand Weapon Surge (25% bonus damage)."
+    },
+    "exoticWeapon": {
+      "name": "Final Warning (Kinetic Sidearm) or Quicksilver Storm",
+      "desc": "Final Warning reaches absurd single-target damage with Foetracer x4 Surge."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Maxes Resilience and Discipline for nonstop ability tags and Tangles."
+    },
+    "legendaries": [
+      "Scintillation \u2014 Rewind Rounds + Bait and Switch",
+      "Rufus's Fury \u2014 Demolitionist + Hatchling",
+      "The Call \u2014 Lead from Gold + Hatchling"
+    ],
+    "aspects": "Whirling Maelstrom + Widow's Silk (2 grenade charges)",
+    "fragments": [
+      "Thread of Generation \u2014 Grenade energy on damage",
+      "Thread of Fury \u2014 Melee energy on Tangle hit",
+      "Thread of Warding \u2014 Woven Mail on Orb pickup",
+      "Thread of Propagation \u2014 Unraveling Rounds on melee kill"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Mobility / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Strand Loader",
+      "Chest: 2x Strand Reserve Mods + Concussive Dampener",
+      "Legs: Recuperation + Innervation + Insulation",
+      "Class Item: Time Dilation + Reaper + Bomber"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Hit a major with Threaded Spike or Grapple to trigger free x4 Strand Surge \u2192 shred with Final Warning/Scintillation \u2192 spawn and detonate Whirling Maelstrom."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Strand",
+    "goals": [
+      "crowd control",
+      "survivability"
+    ],
+    "title": "Sixth Coyote Double-Decoy Suspend Hunter",
+    "exoticArmor": {
+      "name": "Sixth Coyote (Chest)",
+      "desc": "Grants two dodge charges to deploy back-to-back Threaded Specter decoys or Ensnaring Slams."
+    },
+    "exoticWeapon": {
+      "name": "Wish-Keeper (Kinetic Bow) or Quicksilver Storm",
+      "desc": "Safe, ranged Suspend traps while decoys pull 100% of enemy aggro."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Combines decoy safety with Revenant finisher durability."
+    },
+    "legendaries": [
+      "The Call \u2014 Demolitionist + One for All",
+      "Scintillation \u2014 Rewind Rounds + Bait and Switch",
+      "Rufus's Fury \u2014 Demolitionist + Hatchling"
+    ],
+    "aspects": "Threaded Specter + Ensnaring Slam",
+    "fragments": [
+      "Thread of Mind \u2014 Class ability energy on suspended kills",
+      "Thread of Continuity \u2014 Longer Suspend & Sever",
+      "Thread of Warding \u2014 Woven Mail on Orb pickup",
+      "Thread of Generation \u2014 Grenade energy on damage"
+    ],
+    "stats": [
+      "Mobility / Class",
+      "Resilience / Health",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Bolstering Detonation + Focusing Strike",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Insulation + Strand Surge",
+      "Class Item: Reaper + Utility Kickstart + Distribution"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Drop Threaded Specter decoys to pull enemy fire \u2192 slam or shoot Wish-Keeper traps to suspend entire rooms \u2192 clean up safely and refund dodges."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Solar",
+    "goals": [
+      "boss dps",
+      "survivability"
+    ],
+    "title": "Celestial Nighthawk & Still Hunt Boss-Melter",
+    "exoticArmor": {
+      "name": "Celestial Nighthawk (Helmet)",
+      "desc": "Compresses Golden Gun into one massive precision shot that refunds 33% Super energy on kills; buffs Still Hunt."
+    },
+    "exoticWeapon": {
+      "name": "Still Hunt (Energy Sniper)",
+      "desc": "Charges its own mini Golden Gun shot off Orbs and precision hits, scaling with Nighthawk."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Salvations Edge / Master Dungeon)",
+      "desc": "Pushes Resilience and Mobility/Discipline to 100 while leaving full room for 3x Solar Surges."
+    },
+    "legendaries": [
+      "Aberrant Action \u2014 Heal Clip + Incandescent",
+      "Apex Predator \u2014 Reconstruction + Bait and Switch",
+      "Zaouli's Bane \u2014 Explosive Payload + Incandescent"
+    ],
+    "aspects": "Knock 'Em Down + On Your Mark",
+    "fragments": [
+      "Ember of Empyrean \u2014 Solar kills extend Restoration & Radiant",
+      "Ember of Torches \u2014 Knife hits make you Radiant",
+      "Ember of Solace \u2014 Longer Radiant & Restoration",
+      "Ember of Ashes \u2014 More Scorch stacks"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Mobility / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Solar Loader + Dexterity",
+      "Chest: 2x Solar Reserve Mods + Concussive Dampener",
+      "Legs: 3x Solar Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Distribution"
+    ],
+    "artifact": {
+      "name": "Queensfoil Censer",
+      "perks": [
+        "Col 2 \u2014 Kindling Trigger: While Radiant, Solar weapons apply Scorch to unscorched combatants.",
+        "Col 3 \u2014 Flint Striker: Rapid Solar precision hits or final blows grant Radiant.",
+        "Col 4 \u2014 Revitalizing Blast: Solar ability damage weakens Champions and bosses.",
+        "Col 5 \u2014 Rays of Precision / Argent Ordnance: Solar precision final blows while Radiant Ignite; Rockets consume Armor Charge for bonus damage & reload."
+      ]
+    },
+    "loop": "Go Radiant with Knife Trick \u2192 fire Celestial Golden Gun into the boss \u2192 immediately swap to Still Hunt for its charged Cayde's Retribution shot."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Solar",
+    "goals": [
+      "ad clear",
+      "ability spam"
+    ],
+    "title": "Caliban's Hand Infinite Ignition Gunslinger",
+    "exoticArmor": {
+      "name": "Caliban's Hand (Gauntlets)",
+      "desc": "Proximity Knife final blows immediately trigger massive Solar Ignitions and refund the knife."
+    },
+    "exoticWeapon": {
+      "name": "Sunshot (Energy Hand Cannon) or Dragon's Breath",
+      "desc": "Sunshot cleans up any survivors with chaining Solar explosions."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Optimizes Resilience, Mobility, and Discipline."
+    },
+    "legendaries": [
+      "Aberrant Action \u2014 Heal Clip + Incandescent",
+      "Zaouli's Bane \u2014 Explosive Payload + Incandescent",
+      "Apex Predator \u2014 Reconstruction + Bait and Switch"
+    ],
+    "aspects": "Knock 'Em Down + On Your Mark",
+    "fragments": [
+      "Ember of Char \u2014 Ignitions spread Scorch",
+      "Ember of Blistering \u2014 Ignition kills grant grenade energy",
+      "Ember of Eruption \u2014 Larger Ignitions",
+      "Ember of Torches \u2014 Radiant on melee hit"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Mobility / Class",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Solar Weapon Surge",
+      "Class Item: Reaper + Outreach + Distribution"
+    ],
+    "artifact": {
+      "name": "Queensfoil Censer",
+      "perks": [
+        "Col 2 \u2014 Kindling Trigger: While Radiant, Solar weapons apply Scorch to unscorched combatants.",
+        "Col 3 \u2014 Flint Striker: Rapid Solar precision hits or final blows grant Radiant.",
+        "Col 4 \u2014 Revitalizing Blast: Solar ability damage weakens Champions and bosses.",
+        "Col 5 \u2014 Rays of Precision / Argent Ordnance: Solar precision final blows while Radiant Ignite; Rockets consume Armor Charge for bonus damage & reload."
+      ]
+    },
+    "loop": "Throw Proximity Knife into a red-bar to detonate the whole group with an Ignition \u2192 Knock 'Em Down refunds your knife instantly \u2192 repeat nonstop."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Solar",
+    "goals": [
+      "ability spam",
+      "boss dps"
+    ],
+    "title": "Shards of Galanor Blade Barrage Gunslinger",
+    "exoticArmor": {
+      "name": "Shards of Galanor (Gauntlets)",
+      "desc": "Blade Barrage hits and kills refund up to 50% Super energy; Knife kills also grant Super energy."
+    },
+    "exoticWeapon": {
+      "name": "Dragon's Breath (Heavy Rocket) or Gjallarhorn",
+      "desc": "Passive Scorch rockets pair naturally with rapid Blade Barrage cycles."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Maxes Resilience and Intellect/Discipline."
+    },
+    "legendaries": [
+      "Zaouli's Bane \u2014 Explosive Payload + Incandescent",
+      "Apex Predator \u2014 Reconstruction + Bait and Switch",
+      "Aberrant Action \u2014 Heal Clip + Incandescent"
+    ],
+    "aspects": "Knock 'Em Down + On Your Mark",
+    "fragments": [
+      "Ember of Empyrean \u2014 Extends Restoration & Radiant",
+      "Ember of Torches \u2014 Radiant on knife hit",
+      "Ember of Ashes \u2014 More Scorch stacks",
+      "Ember of Solace \u2014 Longer buffs"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Intellect / Super",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: 2x Solar Reserve Mods + Concussive Dampener",
+      "Legs: Recuperation + Solar Weapon Surge",
+      "Class Item: Reaper + Distribution + Time Dilation"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Spam Knife Trick kills to rapidly charge Blade Barrage \u2192 fire Blade Barrage at majors/bosses to refund half your Super immediately."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Void",
+    "goals": [
+      "survivability",
+      "ad clear"
+    ],
+    "title": "Gyrfalcon's Hauberk Perma-Invis & Volatile Hunter",
+    "exoticArmor": {
+      "name": "Gyrfalcon's Hauberk (Chest)",
+      "desc": "Exiting invisibility grants Volatile Rounds to all Void weapons; defeating Volatile targets turns you invisible again nonstop."
+    },
+    "exoticWeapon": {
+      "name": "Collective Obligation (Energy Pulse) or Le Monarque (Energy Bow)",
+      "desc": "Le Monarque spreads poison and suppresses Overloads; Collective Obligation leeches Volatile & Weaken."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Optimizes Mobility, Resilience, and Discipline for seamless Vanishing Step loops."
+    },
+    "legendaries": [
+      "The Title / Funnelweb / Riposte \u2014 Repulsor Brace + Destabilizing Rounds",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "Mountaintop / The Call for major targets"
+    ],
+    "aspects": "Stylish Executioner + Vanishing Step",
+    "fragments": [
+      "Echo of Starvation \u2014 Orbs/Void Breaches grant Devour",
+      "Echo of Persistence \u2014 Longer Invisibility & Devour",
+      "Echo of Undermining \u2014 Void grenades Weaken targets",
+      "Echo of Harvest \u2014 Weakened kills drop Orb + Void Breach"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Mobility / Class",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Orbs of Restoration + Void Surge",
+      "Class Item: Reaper + Distribution + Utility Kickstart"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Dodge to turn invisible \u2192 fire Void weapon to gain Volatile Rounds \u2192 defeat a Volatile target to trigger Stylish Executioner invis + Repulsor Brace Overshield."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Void",
+    "goals": [
+      "crowd control",
+      "survivability"
+    ],
+    "title": "Orpheus Rig Infinite Deadfall Tether Hunter",
+    "exoticArmor": {
+      "name": "Orpheus Rig (Legs)",
+      "desc": "Deadfall Tether returns up to 50% Super energy based on enemies tethered; adds an extra volley to Moebius Quiver."
+    },
+    "exoticWeapon": {
+      "name": "Le Monarque (Energy Bow) or Witherhoard (Kinetic GL)",
+      "desc": "Tether shares weapon damage across all linked targets for instant room wipes."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Balances Resilience, Mobility, and Intellect."
+    },
+    "legendaries": [
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "Commemoration \u2014 Reconstruction + Killing Tally",
+      "Repulsor Brace + Destabilizing Rounds SMG/Auto"
+    ],
+    "aspects": "Vanishing Step + Trapper's Ambush",
+    "fragments": [
+      "Echo of Starvation \u2014 Devour on Orb pickup",
+      "Echo of Undermining \u2014 Weakening grenades",
+      "Echo of Persistence \u2014 Longer buffs",
+      "Echo of Harvest \u2014 Orb + Void Breach"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Intellect / Super",
+      "Mobility / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Void Loader + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Void Weapon Surge",
+      "Class Item: Reaper + Distribution + Utility Kickstart"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Shoot Deadfall Tether into a spawn door to weaken and lock down every enemy \u2192 refund 50% Super immediately \u2192 farm Orbs and tether again."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Void",
+    "goals": [
+      "survivability",
+      "ability spam"
+    ],
+    "title": "Omnioculus GM-Carry Smoke & Resist Hunter",
+    "exoticArmor": {
+      "name": "Omnioculus (Chest)",
+      "desc": "Grants two Smoke Bomb charges, 50% DR while invisible, and refunds smoke energy when making allies invisible."
+    },
+    "exoticWeapon": {
+      "name": "Le Monarque (Energy Bow) or Buried Bloodline",
+      "desc": "High-value utility for endgame Grandmaster Nightfalls."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Combines Omnioculus 50% stealth DR with Revenant finisher safety."
+    },
+    "legendaries": [
+      "Commemoration \u2014 Reconstruction + Killing Tally",
+      "The Call \u2014 Lead from Gold + One for All",
+      "Riptide \u2014 Auto-Loading + Chill Clip"
+    ],
+    "aspects": "Trapper's Ambush (smoke dive) + Vanishing Step",
+    "fragments": [
+      "Echo of Persistence \u2014 Longer invisibility",
+      "Echo of Provision \u2014 Grenade damage grants melee energy",
+      "Echo of Starvation \u2014 Devour",
+      "Echo of Obscurity \u2014 Finishers grant invisibility"
+    ],
+    "stats": [
+      "Mobility / Class",
+      "Resilience / Health",
+      "Strength / Melee"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + 2x Elemental Resistances",
+      "Legs: Recuperation + Invigoration + Insulation",
+      "Class Item: Reaper + Utility Kickstart + Healthy Finisher"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Hit your team with Trapper's Ambush smoke dive to grant 50% DR and refund your charge \u2192 revive teammates safely or bypass deadly sections in GMs."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Arc",
+    "goals": [
+      "ad clear",
+      "survivability",
+      "ability spam"
+    ],
+    "title": "Gifted Conviction Jolt & DR Arcstrider",
+    "exoticArmor": {
+      "name": "Gifted Conviction (Chest)",
+      "desc": "Activating Ascension drops bouncing Jolting explosives and stacks up to 50% damage resistance near Jolted enemies."
+    },
+    "exoticWeapon": {
+      "name": "Trinity Ghoul (Energy Bow) or Legend of Acrius",
+      "desc": "Trinity Ghoul wipes red-bars effortlessly."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Vesper's Host / Master Dungeon)",
+      "desc": "Balances Resilience and Mobility for constant Ascension air-spins."
+    },
+    "legendaries": [
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Ikelos_SG / Wastelander \u2014 One-Two Punch",
+      "Crux Termination IV \u2014 Reconstruction + Explosive Light"
+    ],
+    "aspects": "Ascension + Flow State",
+    "fragments": [
+      "Spark of Resistance \u2014 DR while surrounded",
+      "Spark of Ions \u2014 Ionic Traces on Jolted kills",
+      "Spark of Discharge \u2014 Ionic Traces on Arc weapon kills",
+      "Spark of Shock \u2014 Grenades Jolt"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Mobility / Class",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Invigoration + Arc Surge",
+      "Class Item: Reaper + Distribution + Outreach"
+    ],
+    "artifact": {
+      "name": "Tablet of Ruin",
+      "perks": [
+        "Col 2 \u2014 Unraveling Orbs: Orbs of Power and Tangles grant Strand weapons Unraveling Rounds.",
+        "Col 3 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Horde Shuttle / Maligned Harvest: Unraveled hits spawn Threadlings; rapid Volatile creates weakening bursts.",
+        "Col 5 \u2014 Defibrillating Blast / Void Flux: Champion stuns grant max Bolt Charge + heal; weakened Void kills spread Volatile."
+      ]
+    },
+    "loop": "Jump and activate Ascension to Jolt a crowd, become Amplified, and stack Gifted Conviction DR \u2192 finish Jolted foes for Ionic Traces."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Arc",
+    "goals": [
+      "survivability",
+      "boss dps"
+    ],
+    "title": "Liar's Handshake Combination-Blow Arcstrider",
+    "exoticArmor": {
+      "name": "Liar's Handshake (Gauntlets)",
+      "desc": "Every second Arc melee deals massive Cross Counter damage and heals you instantly."
+    },
+    "exoticWeapon": {
+      "name": "Tractor Cannon (Heavy Shotgun)",
+      "desc": "Applies a 30% Weaken debuff before you unload Cross Counter punches."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Pushes Resilience and Mobility to 100 for nonstop Gambler's Dodge resets."
+    },
+    "legendaries": [
+      "Wastelander / Swordbreaker \u2014 One-Two Punch",
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Crux Termination IV \u2014 Reconstruction + Explosive Light"
+    ],
+    "aspects": "Lethal Current (dodging Jolts on punch) + Flow State",
+    "fragments": [
+      "Spark of Resistance \u2014 DR while surrounded",
+      "Spark of Feedback \u2014 Extra melee damage when hit",
+      "Spark of Ions \u2014 Ionic Traces on Jolted kills",
+      "Spark of Shock \u2014 Grenades Jolt"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Mobility / Class",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + 2x Melee Resistance",
+      "Legs: Recuperation + Invigoration",
+      "Class Item: Reaper + Outreach + Powerful Attraction"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Dodge near an enemy \u2192 punch to build Combination Blow x3 and trigger Lethal Current Jolt \u2192 weave One-Two Punch shotgun blasts into Liar's Cross Counter hits."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Arc",
+    "goals": [
+      "crowd control",
+      "ad clear"
+    ],
+    "title": "Shinobu's Vow Skip-Grenade Spam Arcstrider",
+    "exoticArmor": {
+      "name": "Shinobu's Vow (Gauntlets)",
+      "desc": "Grants two Skip Grenade charges, improves tracking, and refunds grenade energy on hits."
+    },
+    "exoticWeapon": {
+      "name": "Coldheart (Energy Trace Rifle) or Trinity Ghoul",
+      "desc": "Spawns Ionic Traces nonstop to keep Skip Grenades rolling."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Optimizes Resilience and Discipline."
+    },
+    "legendaries": [
+      "Indebted Kindness \u2014 Lead from Gold + Voltshot",
+      "Forbearance \u2014 Ambitious Assassin + Chain Reaction",
+      "Crux Termination IV \u2014 Reconstruction + Explosive Light"
+    ],
+    "aspects": "Flow State + Ascension",
+    "fragments": [
+      "Spark of Shock \u2014 Skip Grenades Jolt targets",
+      "Spark of Ions \u2014 Ionic Traces on Jolted kills",
+      "Spark of Discharge \u2014 Arc weapon Ionic Traces",
+      "Spark of Resistance \u2014 DR while surrounded"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Mobility / Class"
+    ],
+    "armorMods": [
+      "Helmet: Ashes to Assets + Harmonic Siphon",
+      "Arms: Firepower + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Innervation + Recuperation + Arc Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Spam Jolting Skip Grenades into crowds \u2192 Shinobu's Vow + Ionic Traces refund them almost immediately."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Stasis",
+    "goals": [
+      "ability spam",
+      "crowd control"
+    ],
+    "title": "Mask of Fealty Shuriken-Storm Revenant",
+    "exoticArmor": {
+      "name": "Mask of Fealty (Helmet)",
+      "desc": "Withering Blade hits spawn extra bouncing shurikens and Stasis crystals, refunding melee energy on shatters."
+    },
+    "exoticWeapon": {
+      "name": "Verglas Curve (Kinetic Bow) or Wicked Implement (Kinetic Scout)",
+      "desc": "Both weapons keep targets slowed/frozen and create extra crystals."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Pairs Revenant set bonuses with Frost Armor and crystal shatters."
+    },
+    "legendaries": [
+      "Bold Endings / Live Fire \u2014 Headstone + Rimestealer",
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch",
+      "Indebted Kindness for fast shatters"
+    ],
+    "aspects": "Grim Harvest + Touch of Winter",
+    "fragments": [
+      "Whisper of Rime \u2014 Max Frost Armor",
+      "Whisper of Shards \u2014 Crystal shatter grenade regen",
+      "Whisper of Fissures \u2014 Larger shatter damage",
+      "Whisper of Hedrons \u2014 Stat bumps on freeze"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Strength / Melee",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Recuperation + Invigoration + Stasis Surge",
+      "Class Item: Reaper + Distribution + Outreach"
+    ],
+    "artifact": {
+      "name": "Slayer Baron Apothecary Satchel",
+      "perks": [
+        "Col 2 \u2014 One With Frost: Frost Armor boosts Stasis weapon reload speed and stability.",
+        "Col 3 \u2014 Wind Chill: Rapid Stasis weapon precision hits grant Frost Armor stacks.",
+        "Col 4 \u2014 Hail the Storm: Shattering Stasis crystals releases damaging/slowing ice shards.",
+        "Col 5 \u2014 Brain Freeze & Served Cold: Frozen enemies emit slowing fog; Stasis Shards restore class energy."
+      ]
+    },
+    "loop": "Throw Withering Blade to spawn bouncing shurikens and crystals \u2192 shatter them to refund melee energy and build Frost Armor."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Stasis",
+    "goals": [
+      "survivability",
+      "crowd control"
+    ],
+    "title": "Renewal Grasps Duskfield Tank Revenant",
+    "exoticArmor": {
+      "name": "Renewal Grasps (Gauntlets)",
+      "desc": "Enlarges Duskfield Grenades, grants Frost Armor to allies inside, and reduces enemy outgoing damage."
+    },
+    "exoticWeapon": {
+      "name": "Wicked Implement (Kinetic Scout) or Ager's Scepter",
+      "desc": "Nonstop slows and freezes inside giant Duskfield domes."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Stacks Revenant finisher DR with Frost Armor inside Duskfields."
+    },
+    "legendaries": [
+      "Bold Endings \u2014 Headstone + Rimestealer",
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch",
+      "Deliverance \u2014 Demolitionist + Chill Clip"
+    ],
+    "aspects": "Touch of Winter + Grim Harvest",
+    "fragments": [
+      "Whisper of Rime \u2014 Max Frost Armor",
+      "Whisper of Shards \u2014 Shatter crystal in middle for fast grenade regen",
+      "Whisper of Chains \u2014 Extra DR near frozen targets",
+      "Whisper of Durance \u2014 Longer Duskfields"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Mobility / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Firepower + Grenade Kickstart",
+      "Chest: Concussive Dampener + 2x Elemental Resistances",
+      "Legs: Innervation + Recuperation + Stasis Surge",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Slayer Baron Apothecary Satchel",
+      "perks": [
+        "Col 2 \u2014 One With Frost: Frost Armor boosts Stasis weapon reload speed and stability.",
+        "Col 3 \u2014 Wind Chill: Rapid Stasis weapon precision hits grant Frost Armor stacks.",
+        "Col 4 \u2014 Hail the Storm: Shattering Stasis crystals releases damaging/slowing ice shards.",
+        "Col 5 \u2014 Brain Freeze & Served Cold: Frozen enemies emit slowing fog; Stasis Shards restore class energy."
+      ]
+    },
+    "loop": "Throw Duskfield at your feet or onto a Champion \u2192 shatter the center Touch of Winter crystal to refill your next grenade while stacking massive DR."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Stasis",
+    "goals": [
+      "ad clear",
+      "boss dps"
+    ],
+    "title": "Foetracer Shatter & Stasis-Surge Revenant",
+    "exoticArmor": {
+      "name": "Foetracer (Helmet)",
+      "desc": "Withering Blade or Silence & Squall hits grant free x4 Stasis Weapon Surge for Cold Comfort/Ager's."
+    },
+    "exoticWeapon": {
+      "name": "Ager's Scepter (Special Trace Rifle) or Verglas Curve",
+      "desc": "Melts majors and crowds effortlessly with free x4 Surge."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Balances Resilience, Discipline, and Mobility."
+    },
+    "legendaries": [
+      "Cold Comfort \u2014 Envious Assassin + Bait and Switch",
+      "Bold Endings \u2014 Headstone + Rimestealer",
+      "Deliverance \u2014 Demolitionist + Chill Clip"
+    ],
+    "aspects": "Shatterdive + Touch of Winter",
+    "fragments": [
+      "Whisper of Fissures \u2014 Larger shatter damage",
+      "Whisper of Shards \u2014 Crystal shatter grenade regen",
+      "Whisper of Rime \u2014 Max Frost Armor",
+      "Whisper of Impetus \u2014 Damaging targets with melee reloads weapons"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Mobility / Class"
+    ],
+    "armorMods": [
+      "Helmet: Heavy Ammo Finder + Harmonic Siphon",
+      "Arms: Stasis Loader + Dexterity",
+      "Chest: 2x Stasis Reserve Mods + Concussive Dampener",
+      "Legs: Recuperation + Innervation",
+      "Class Item: Time Dilation + Reaper + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Hit a boss with Withering Blade for free x4 Stasis Surge + auto-reload \u2192 unload Bait and Switch Cold Comfort while Silence & Squall keeps targets frozen."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Prismatic",
+    "goals": [
+      "survivability",
+      "ability spam",
+      "ad clear"
+    ],
+    "title": "Relativism Combo-Blow Invis Prismatic Hunter",
+    "exoticArmor": {
+      "name": "Relativism (Exotic Class Item: Caliban + Liar)",
+      "desc": "Caliban + Liar causes Solar Ignitions on every powered melee kill while stacking massive melee damage."
+    },
+    "exoticWeapon": {
+      "name": "Tractor Cannon (Heavy Shotgun) or Still Hunt",
+      "desc": "Tractor Cannon weakens bosses for massive Liar's/Combination Blow punches."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Master Dungeon Split)",
+      "desc": "Free +3 slots round out Mobility, Resilience, and Discipline."
+    },
+    "legendaries": [
+      "The Call \u2014 Lead from Gold + One for All",
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "Wastelander / Swordbreaker \u2014 One-Two Punch"
+    ],
+    "aspects": "Stylish Executioner + Winter's Shroud",
+    "fragments": [
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Purpose \u2014 Elemental buff on Orb pickup",
+      "Facet of Ruin \u2014 Bigger Ignitions & Stasis shatters",
+      "Facet of Dawn \u2014 Radiant on melee hit"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Mobility / Class",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Hands-On + Harmonic Siphon",
+      "Arms: Heavy Handed + Impact Induction",
+      "Chest: Concussive Dampener + Melee Resistance",
+      "Legs: Recuperation + Invigoration + Arc/Solar Surge",
+      "Class Item: Reaper + Outreach + Powerful Attraction"
+    ],
+    "artifact": {
+      "name": "Hunter's Journal",
+      "perks": [
+        "Col 3 \u2014 Threaded Blast: Destroying a Tangle with a Strand weapon creates a larger, more damaging explosion.",
+        "Col 4 \u2014 Radiant Orbs / Galvanic Armor: Orbs grant Radiant on Solar/Prismatic; Amplified grants DR on Arc/Prismatic.",
+        "Col 5 \u2014 Shieldcrush: Woven Mail/Frost Armor/Overshield boosts melee; Amplified/Radiant boosts grenade.",
+        "Col 5 \u2014 Expanding Abyss / Transference: Void sources deal bonus damage to weakened targets; bonus grenade/melee damage while Transcendent."
+      ]
+    },
+    "loop": "Dodge near enemies (Winter's Shroud slows) \u2192 punch with Combination Blow to kill, heal, ignite, and turn invisible \u2192 repeat up to x3."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Prismatic",
+    "goals": [
+      "boss dps",
+      "survivability"
+    ],
+    "title": "Celestial Nighthawk Prismatic Golden Gun Hunter",
+    "exoticArmor": {
+      "name": "Celestial Nighthawk (Helmet)",
+      "desc": "Pairs high-damage single-shot Golden Gun with Transcendence, Stylish Executioner, and Still Hunt."
+    },
+    "exoticWeapon": {
+      "name": "Still Hunt (Energy Sniper)",
+      "desc": "Scales directly with Celestial Nighthawk for back-to-back Golden Gun shots."
+    },
+    "armorSet": {
+      "name": "4-Piece Artifice Armor (Salvations Edge / Master Dungeon)",
+      "desc": "Maxes Resilience and leaves full leg mod capacity for 3x Solar Weapon Surges."
+    },
+    "legendaries": [
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch",
+      "The Call \u2014 Lead from Gold + One for All"
+    ],
+    "aspects": "Stylish Executioner + Winter's Shroud (or Gunpowder Gamble)",
+    "fragments": [
+      "Facet of Purpose \u2014 Restoration on Orb pickup",
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Dawn \u2014 Radiant on melee hit",
+      "Facet of Dominance \u2014 Weakening grenades"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Mobility / Class",
+      "Discipline / Grenade"
+    ],
+    "armorMods": [
+      "Helmet: Heavy Ammo Finder + Harmonic Siphon",
+      "Arms: Solar Loader + Dexterity",
+      "Chest: 2x Solar Reserve Mods + Concussive Dampener",
+      "Legs: 3x Solar Weapon Surge",
+      "Class Item: Time Dilation + Reaper + Distribution"
+    ],
+    "artifact": {
+      "name": "Encrypted Data Disk",
+      "perks": [
+        "Col 3 \u2014 Power from Pain: Rapid final blows against weakened combatants grant Devour.",
+        "Col 4 \u2014 Dielectric: Defeating Arc-debuffed targets grants Bolt Charge (Boost: Orbs + heal).",
+        "Col 4 \u2014 Singularity Blade: With a Void buff, melee and Sword hits weaken and final blows create a weakening burst.",
+        "Col 5 \u2014 Void Infestation / Kinetic Rupture: Defeating weakened targets spawns a weakening seeker; Kinetic hits create Unstoppable ruptures."
+      ]
+    },
+    "loop": "Go Radiant with melee \u2192 tag boss with weakening grenade \u2192 fire Celestial Golden Gun \u2192 immediately swap to Still Hunt's charged shot."
+  },
+  {
+    "class": "Hunter",
+    "subclass": "Prismatic",
+    "goals": [
+      "crowd control",
+      "ability spam"
+    ],
+    "title": "Relativism Inmost/Cyrtarachne Ability-Spam Hunter",
+    "exoticArmor": {
+      "name": "Relativism (Exotic Class Item: Inmost Light + Cyrtarachne)",
+      "desc": "Nonstop ability cooldown acceleration paired with Woven Mail (45% DR) on every grenade throw."
+    },
+    "exoticWeapon": {
+      "name": "Khvostov 7G-0X or Buried Bloodline",
+      "desc": "Fills Transcendence bars fast while staying safe with Devour + Woven Mail."
+    },
+    "armorSet": {
+      "name": "4-Piece Shadestalker Armor (or 2pc Shadestalker + 2pc Artifice)",
+      "desc": "Stacks Revenant finisher DR on top of Woven Mail."
+    },
+    "legendaries": [
+      "Lost Signal \u2014 Auto-Loading + Demolitionist",
+      "The Call \u2014 Lead from Gold + One for All",
+      "Edge Transit \u2014 Envious Assassin + Bait and Switch"
+    ],
+    "aspects": "Gunpowder Gamble + Stylish Executioner",
+    "fragments": [
+      "Facet of Protection \u2014 DR while surrounded",
+      "Facet of Balance \u2014 Light/Dark kills refund opposite ability",
+      "Facet of Purpose \u2014 Elemental buff on Orb pickup",
+      "Facet of Ruin \u2014 Bigger Ignitions & Shatters"
+    ],
+    "stats": [
+      "Resilience / Health",
+      "Discipline / Grenade",
+      "Mobility / Class"
+    ],
+    "armorMods": [
+      "Helmet: Harmonic Siphon + Heavy Ammo Finder",
+      "Arms: Firepower + Impact Induction",
+      "Chest: Concussive Dampener + Elemental Resistances",
+      "Legs: Innervation + Recuperation + Better Already",
+      "Class Item: Reaper + Bomber + Distribution"
+    ],
+    "artifact": {
+      "name": "Implement of Curiosity",
+      "perks": [
+        "Col 3 \u2014 Fever and Chill: Rapid Solar precision hits grant Radiant; rapid Stasis precision hits grant Frost Armor.",
+        "Col 4 \u2014 Cauterized Darkness: Stasis/Strand-debuffed non-bosses take increased Solar damage.",
+        "Col 4 \u2014 Threaded Blast: Destroying a Tangle with Strand damage increases explosion radius and damage.",
+        "Col 5 \u2014 Shieldcrush / Elemental Overdrive: Woven Mail/Frost Armor/Overshield boosts melee regen & damage; Amplified/Radiant boosts grenade regen & damage."
+      ]
+    },
+    "loop": "Alternate Duskfield/Grapple, Threaded Spike, and dodge to keep Inmost Light x2 and Woven Mail rolling \u2192 nuke waves with Gunpowder Gamble."
+  }
+]
